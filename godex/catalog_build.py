@@ -5,7 +5,9 @@ Sources (downloaded into .cache/sources, or read from --sources DIR):
   * pokemon-go-api pokedex  - names, generations, legendary/mythical/ultra beast class, Megas, Gigantamax,
                               GO icon file names, older costumes
   * Leek Duck shiny list    - every released shiny, per form and costume (matched by GO icon file name)
-  * pogoapi.net             - which species are released
+  * pogoapi.net             - which species are released (no longer kept up to date, so also:)
+  * PvPoke game master      - which species are released, kept current; only ever adds to the released list
+                              (it leaves out ones that can't battle, such as Ditto)
 
 The catalog holds facts only (names, numbers, types, flags). No images are downloaded or stored here.
 Local corrections live in data/overrides.json and are applied last.
@@ -28,6 +30,7 @@ SOURCES = {
     "pokedex.json": "https://pokemon-go-api.github.io/pokemon-go-api/api/pokedex.json",
     "released_pokemon.json": "https://pogoapi.net/api/v1/released_pokemon.json",
     "leekduck_shiny.json": "https://leekduck.com/shiny/pms.json",
+    "pvpoke.json": "https://raw.githubusercontent.com/pvpoke/pvpoke/master/src/data/gamemaster.min.json",
 }
 USER_AGENT = "godex-catalog-builder/1.0 (self-hosted Pokemon GO collection tracker; weekly)"   # ASCII only
 MONTHS = {"JAN": "January", "FEB": "February", "MAR": "March", "APR": "April", "JUN": "June", "JUL": "July",
@@ -104,7 +107,8 @@ def build(src: dict, ov: dict) -> dict:
     future_names = {x["aa_fn"] for x in listed} - {x["aa_fn"] for x in shiny_list}
     shiny_names = {x["aa_fn"] for x in shiny_list}               # GO icon names of every released shiny
     shiny_dex = {int(x["dex"]) for x in shiny_list}
-    released = {int(k) for k in src["released_pokemon.json"]} | shiny_dex
+    released = {int(k) for k in src["released_pokemon.json"]} | shiny_dex | {
+        int(m["dex"]) for m in (src.get("pvpoke.json") or {}).get("pokemon", []) if m.get("released")}
 
     settings, form_lists, backgrounds, dynamax_forms = {}, {}, [], set()
     for t in gm:

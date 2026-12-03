@@ -15,8 +15,26 @@
     "PXP": "PXP",
     "BB": "BB"
   },
-  "_untargeted": "Forms that exist in the game data but cannot be caught or kept (battle-only or internal). They stay in the catalog but do not count towards completion.",
+  "_untargeted": "Forms that exist in the game data but cannot be caught or kept (battle-only or internal), or are not announced for GO (Silvally types other than Normal). They stay in the catalog but do not count towards completion.",
   "untargeted_forms": [
+    "WISHIWASHI_SCHOOL",
+    "SILVALLY_FIGHTING",
+    "SILVALLY_FLYING",
+    "SILVALLY_POISON",
+    "SILVALLY_GROUND",
+    "SILVALLY_ROCK",
+    "SILVALLY_BUG",
+    "SILVALLY_GHOST",
+    "SILVALLY_STEEL",
+    "SILVALLY_FIRE",
+    "SILVALLY_WATER",
+    "SILVALLY_GRASS",
+    "SILVALLY_ELECTRIC",
+    "SILVALLY_PSYCHIC",
+    "SILVALLY_ICE",
+    "SILVALLY_DRAGON",
+    "SILVALLY_DARK",
+    "SILVALLY_FAIRY",
     "DARMANITAN_ZEN",
     "DARMANITAN_GALARIAN_ZEN",
     "MELOETTA_PIROUETTE",
@@ -32,17 +50,27 @@
   "untargeted_form_suffixes": [
     "_S"
   ],
-  "_species": "Per-species flag overrides keyed by National Dex number: released, shiny, shadow, gmax, dynamax, sizes (XXS/XXL records), lucky.",
+  "_species": "Per-species flag overrides keyed by National Dex number: released, shiny, shadow, gmax, dynamax, sizes (XXS/XXL records), lucky. Announced debuts count as released: Wishiwashi (season from 1 December 2026), Type: Null and Silvally (GO Tour: Alola, February 2027).",
   "species": {
     "151": {"sizes": false},
     "946": {"released": true},
     "947": {"released": true},
-    "884": {"gmax": true}
+    "884": {"gmax": true},
+    "746": {"released": true},
+    "772": {"released": true},
+    "773": {"released": true}
   },
   "_forms": "Per-form flag overrides keyed by form id: released, shiny, shadow, dynamax, name, kind. Dynamax: forms newer than the game master's Max Battle list.",
   "forms": {
     "DIALGA": {"dynamax": true},
-    "PALKIA": {"dynamax": true}
+    "PALKIA": {"dynamax": true},
+    "MINIOR_RED": {"name": "Red Core"},
+    "MINIOR_ORANGE": {"name": "Orange Core"},
+    "MINIOR_YELLOW": {"name": "Yellow Core"},
+    "MINIOR_GREEN": {"name": "Green Core"},
+    "MINIOR_BLUE": {"name": "Blue Core"},
+    "MINIOR_INDIGO": {"name": "Indigo Core"},
+    "MINIOR_VIOLET": {"name": "Violet Core"}
   },
   "background_tokens": {
     "GOFEST": "GO Fest",
@@ -102,7 +130,14 @@
     "pm855.fP_HALLOWEEN_2026_01": {"name": "Phony, Bow"},
     "pm68.fWILDAREA_2026_01": {"name": "Modern Jacket"},
     "pm705.fHISUIAN": {"name": "Hisuian", "kind": "regional", "region_tag": "hisuian", "types": ["steel", "dragon"], "sort": 1},
-    "pm706.fHISUIAN": {"name": "Hisuian", "kind": "regional", "region_tag": "hisuian", "types": ["steel", "dragon"], "sort": 1}
+    "pm706.fHISUIAN": {"name": "Hisuian", "kind": "regional", "region_tag": "hisuian", "types": ["steel", "dragon"], "sort": 1},
+    "pm478.fMEGA": {"name": "Mega", "kind": "mega", "types": ["ice", "ghost"], "sort": 900},
+    "pm780.fMEGA": {"name": "Mega", "kind": "mega", "types": ["normal", "dragon"], "sort": 900},
+    "pm114.fWINTER_2026_01": {"name": "Holiday Attire"},
+    "pm465.fWINTER_2026_01": {"name": "Holiday Attire"},
+    "pm194.fPALDEA_WINTER_2026_01": {"name": "Paldean, Holiday Attire"},
+    "pm980.fWINTER_2026_01": {"name": "Holiday Attire"},
+    "pm25.fANNIVERSARY_2026_THAILAND_01": {"name": "PokéXciting! Bangkok"}
   },
   "_regional_species": "Regional exclusives in Pokémon GO (caught only in some parts of the world, or with region-locked forms such as Vivillon patterns). Search: regional, exclusive. Correct any one on its Pokémon page.",
   "regional_species": [83, 115, 122, 128, 214, 222, 313, 314, 324, 335, 336, 337, 338, 357, 369, 417, 422, 423, 441, 455,

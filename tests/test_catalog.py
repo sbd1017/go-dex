@@ -92,3 +92,15 @@ def test_dynamax_is_recordable_but_not_counted_and_future_shinies_wait():
     assert forms["BULBASAUR_MEGA"]["released"] is False              # a Mega debuting later
     rows = list(catalog.catalog_variants(cat["species"][0], forms["BULBASAUR"], True))
     assert (0, "normal", "dynamax", False) in rows and (1, "normal", "dynamax", False) in rows
+
+
+def test_pvpoke_only_adds_released_species():
+    src = sources()
+    src["released_pokemon.json"] = {}
+    src["leekduck_shiny.json"] = []
+    assert catalog_build.build(src, OV)["species"][0]["released"] is False
+    src["pvpoke.json"] = {"pokemon": [{"dex": 1, "speciesId": "bulbasaur", "released": True}]}
+    assert catalog_build.build(src, OV)["species"][0]["released"] is True
+    src["released_pokemon.json"] = {"1": {"name": "Bulbasaur"}}
+    src["pvpoke.json"] = {"pokemon": [{"dex": 1, "speciesId": "bulbasaur", "released": False}]}
+    assert catalog_build.build(src, OV)["species"][0]["released"] is True     # never takes one away

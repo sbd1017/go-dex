@@ -102,7 +102,7 @@ single form.
 
 `data/catalog.json` holds species, forms, costumes, Megas, Gigantamax, shadow availability and backgrounds.
 It is built from the PokeMiners game master, pokemon-go-api, Leek Duck's shiny list (released shinies per form and
-costume) and pogoapi.net, with local fixes in `data/overrides.json`. Dynamax comes from the game master's Max Battle
+costume), pogoapi.net and the PvPoke game master (which species are released), with local fixes in `data/overrides.json`. Dynamax comes from the game master's Max Battle
 data. A shiny Leek Duck lists ahead of its release date only counts from that day, and a Mega debuting later
 stays unreleased until then. A server install updates it weekly on its own,
 checks it, and lists what was added on the Data page ([docs/DEPLOY.md](docs/DEPLOY.md)); your collection is never
