@@ -459,6 +459,83 @@ def save_background(conn, batch, name: str, kind: str, bg_id: str | None = None)
     return after
 
 
+# ------------------------------------------------------------------ scrapbook (GO Stamp Rallies)
+
+def _date(v, name) -> str | None:
+    if v in (None, ""):
+        return None
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(v)):
+        raise Invalid(f"{name} must be a date (YYYY-MM-DD)")
+    return str(v)
+
+
+def _stamp_row(conn, rally_id, stamp_id):
+    return _row(conn, "SELECT * FROM rally_stamps WHERE rally_id = ? AND stamp_id = ?", (rally_id, stamp_id))
+
+
+def _put_stamp(conn, row: dict | None, rally_id, stamp_id):
+    conn.execute("DELETE FROM rally_stamps WHERE rally_id = ? AND stamp_id = ?", (rally_id, stamp_id))
+    if row:
+        conn.execute("INSERT INTO rally_stamps (rally_id, stamp_id, how, friend, got_on) VALUES (?, ?, ?, ?, ?)",
+                     (row["rally_id"], row["stamp_id"], row["how"], row.get("friend") or "", row.get("got_on")))
+
+
+def set_stamps(conn, batch, rallies, rally_id, stamp_ids, how, friend="", got_on=None) -> int:
+    """Mark stamps of one rally as collected yourself ('self'), gifted ('gift'), or not had (how None)."""
+    rally_id = str(rally_id or "")
+    if not rallies.has(rally_id):
+        raise Invalid("Unknown stamp rally")
+    if not isinstance(stamp_ids, list) or not stamp_ids or len(stamp_ids) > 1000:
+        raise Invalid("Choose the stamps to change")
+    how = _choice(how, ("self", "gift"), "how", nullable=True)
+    friend = _text(friend, 40, "friend") if how == "gift" else ""
+    got_on = _date(got_on, "date")
+    rally = rallies.get(rally_id)
+    changed = 0
+    for sid in dict.fromkeys(str(x) for x in stamp_ids):
+        if rallies.stamp_group(rally_id, sid) is None:
+            raise Invalid(f"Unknown stamp: {sid}")
+        before = _stamp_row(conn, rally_id, sid)
+        after = ({"rally_id": rally_id, "stamp_id": sid, "how": how, "friend": friend,
+                  "got_on": got_on or (before or {}).get("got_on")} if how else None)
+        if before == after:
+            continue
+        _put_stamp(conn, after, rally_id, sid)
+        name = next(st["name"] for g in rally["groups"] for st in g["stamps"] if st["id"] == sid)
+        state = {"self": "collected", "gift": f"gift{' from ' + friend if friend else ''}", None: "not had"}[how]
+        record(conn, batch, "update" if before and after else "insert" if after else "delete", "rally_stamps",
+               f"{rally_id}|{sid}", before, after, f"Stamp {name} ({rally['name']}): {state}")
+        changed += 1
+    return changed
+
+
+def set_rally_reward(conn, batch, rallies, rally_id, reward_id, claimed, claimed_on=None) -> None:
+    rally_id, reward_id = str(rally_id or ""), str(reward_id or "")
+    if reward_id not in rallies.reward_ids(rally_id):
+        raise Invalid("Unknown stamp rally reward")
+    key = (rally_id, reward_id)
+    before = _row(conn, "SELECT * FROM rally_rewards WHERE rally_id = ? AND reward_id = ?", key)
+    after = {"rally_id": rally_id, "reward_id": reward_id, "claimed_on": _date(claimed_on, "date")} if _bool(claimed) else None
+    if (before is None) == (after is None):
+        return
+    conn.execute("DELETE FROM rally_rewards WHERE rally_id = ? AND reward_id = ?", key)
+    if after:
+        conn.execute("INSERT INTO rally_rewards VALUES (?, ?, ?)", (rally_id, reward_id, after["claimed_on"]))
+    rally = rallies.get(rally_id)
+    record(conn, batch, "insert" if after else "delete", "rally_rewards", f"{rally_id}|{reward_id}", before, after,
+           f"{rally['name']}{': ' + reward_id if reward_id else ''}: reward {'claimed' if after else 'not claimed'}")
+
+
+def scrapbook(conn, private: bool) -> dict:
+    """Your stamps and claimed rewards. The friend a gift came from is private."""
+    stamps = [dict(r) for r in conn.execute("SELECT * FROM rally_stamps ORDER BY rally_id, stamp_id")]
+    if not private:
+        for st in stamps:
+            st.pop("friend", None)
+    return {"stamps": stamps,
+            "rewards": [dict(r) for r in conn.execute("SELECT * FROM rally_rewards ORDER BY rally_id, reward_id")]}
+
+
 def get_settings(conn) -> dict:
     out = dict(SETTINGS)
     out.update({r[0]: r[1] for r in conn.execute("SELECT key, value FROM settings") if r[0] in SETTINGS})
@@ -526,6 +603,14 @@ def undo(conn, batch: str | None = None) -> dict:
                                   "SELECT 1 FROM wishes WHERE background_id = ?",
                                   (r["entity_id"], r["entity_id"])).fetchone():
                 conn.execute("DELETE FROM backgrounds WHERE id = ?", (r["entity_id"],))
+        elif r["entity"] == "rally_stamps":
+            rally_id, stamp_id = r["entity_id"].split("|", 1)
+            _put_stamp(conn, before, rally_id, stamp_id)
+        elif r["entity"] == "rally_rewards":
+            rally_id, reward_id = r["entity_id"].split("|", 1)
+            conn.execute("DELETE FROM rally_rewards WHERE rally_id = ? AND reward_id = ?", (rally_id, reward_id))
+            if before:
+                conn.execute("INSERT INTO rally_rewards VALUES (?, ?, ?)", (rally_id, reward_id, before["claimed_on"]))
         elif r["entity"] == "settings":
             conn.execute("DELETE FROM settings")
             conn.executemany("INSERT INTO settings VALUES (?, ?)", list((before or {}).items()))
@@ -561,6 +646,7 @@ def export(conn) -> dict:
         "custom_backgrounds": [dict(r) for r in conn.execute(
             "SELECT id, name, kind, year FROM backgrounds WHERE custom = 1")],
         "tags": [dict(r) for r in conn.execute("SELECT slug, label, description FROM tags ORDER BY slug")],
+        **scrapbook(conn, private=True),
     }
 
 
@@ -585,7 +671,7 @@ def _same_wish(conn, w: dict) -> bool:
     return False
 
 
-def import_collection(conn, batch, data: dict, mode: str) -> dict:
+def import_collection(conn, batch, data: dict, mode: str, rallies=None) -> dict:
     """Merge (add to what is there) or replace (start over) from an export. Validates everything first;
     the caller's transaction makes it all-or-nothing.
 
@@ -664,9 +750,36 @@ def import_collection(conn, batch, data: dict, mode: str) -> dict:
                 set_species_record(conn, batch, dex, name, value)
         except bad:
             report["skipped"].append(f"records for #{dex}")
+    if rallies is not None:
+        _import_scrapbook(conn, batch, rallies, data, mode, report)
     if isinstance(data.get("settings"), dict):
         try:
             save_settings(conn, batch, data["settings"])
         except bad as exc:
             report["skipped"].append(f"settings: {exc}")
     return report
+
+
+def _import_scrapbook(conn, batch, rallies, data: dict, mode: str, report: dict):
+    """Stamps and claimed rewards. Merging keeps a stamp you collected yourself over a gift."""
+    bad = (Invalid, ValueError, KeyError, TypeError, AttributeError)
+    if mode == "replace":
+        for r in conn.execute("SELECT rally_id, stamp_id FROM rally_stamps").fetchall():
+            if rallies.has(r[0]):
+                set_stamps(conn, batch, rallies, r[0], [r[1]], None)
+        for r in conn.execute("SELECT rally_id, reward_id FROM rally_rewards").fetchall():
+            if rallies.has(r[0]):
+                set_rally_reward(conn, batch, rallies, r[0], r[1], False)
+    for st in data.get("stamps") or []:
+        try:
+            cur = _stamp_row(conn, st["rally_id"], st["stamp_id"])
+            if cur and cur["how"] == "self":
+                continue
+            set_stamps(conn, batch, rallies, st["rally_id"], [st["stamp_id"]], st["how"], st.get("friend", ""), st.get("got_on"))
+        except bad as exc:
+            report["skipped"].append(f"stamp {st.get('rally_id') if isinstance(st, dict) else '?'}: {exc}")
+    for rw in data.get("rewards") or []:
+        try:
+            set_rally_reward(conn, batch, rallies, rw["rally_id"], rw["reward_id"], True, rw.get("claimed_on"))
+        except bad as exc:
+            report["skipped"].append(f"reward {rw.get('rally_id') if isinstance(rw, dict) else '?'}: {exc}")

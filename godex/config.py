@@ -12,6 +12,7 @@ class Config:
     data_dir: pathlib.Path
     sprites_dir: pathlib.Path
     catalog_path: pathlib.Path
+    rallies_path: pathlib.Path  # GO Stamp Rallies for the Scrapbook (data/rallies.json)
     base_path: str            # URL prefix, e.g. /dex  ('' to serve at the root)
     auth: str                 # site | password | none
     password_hash: str        # for auth=password (python -m godex.cli hash-password)
@@ -45,6 +46,7 @@ def load() -> Config:
         data_dir=pathlib.Path(env("DEX_DATA_DIR", str(ROOT / "var"))),
         sprites_dir=pathlib.Path(env("DEX_SPRITES_DIR", str(ROOT / "media" / "sprites"))),
         catalog_path=pathlib.Path(env("DEX_CATALOG", str(ROOT / "data" / "catalog.json"))),
+        rallies_path=pathlib.Path(env("DEX_RALLIES", str(ROOT / "data" / "rallies.json"))),
         base_path="" if base == "/" else base,
         auth=auth,
         password_hash=env("DEX_ADMIN_PASSWORD_HASH", ""),

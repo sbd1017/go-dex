@@ -9,9 +9,10 @@ import * as tradeView from './views/trade.js';
 import * as statsView from './views/stats.js';
 import * as bgView from './views/backgrounds.js';
 import * as dataView from './views/data.js';
+import * as scrapView from './views/scrapbook.js';
 
 const CFG = JSON.parse(document.getElementById('dex-config').textContent);
-const VIEWS = { dex: dexView, wishlist: wishView, trade: tradeView, backgrounds: bgView, stats: statsView, data: dataView };
+const VIEWS = { dex: dexView, wishlist: wishView, trade: tradeView, backgrounds: bgView, stats: statsView, data: dataView, scrapbook: scrapView };
 const TABS = [['dex', '', 'Pokédex', 'dex'], ['wishlist', '/wishlist', 'Wishlist', 'wish'], ['trade', '/trade', 'Trade', 'trade'],
   ['backgrounds', '/backgrounds', 'Backgrounds', 'bg'], ['stats', '/stats', 'Stats', 'chart']];
 
@@ -136,7 +137,7 @@ export const app = {
     if (!sameView) window.scrollTo(0, 0);
     const s = this.model.settings;
     const who = s.owner_name ? `${s.owner_name}'s ` : '';
-    const titles = { dex: s.title || 'Pokédex', wishlist: 'Wishlist', trade: 'Trade', backgrounds: 'Backgrounds', stats: 'Stats', data: 'Data' };
+    const titles = { dex: s.title || 'Pokédex', wishlist: 'Wishlist', trade: 'Trade', backgrounds: 'Backgrounds', stats: 'Stats', data: 'Data', scrapbook: 'Scrapbook' };
     document.title = `${who}${titles[this.route.view]}${CFG.admin ? ' · editing' : ''}`;
   },
 
@@ -167,6 +168,9 @@ export const app = {
         h('span', { class: 'brand-t' }, s.owner_name ? h('small', { text: `${s.owner_name}'s` }) : null, h('b', { text: s.title || 'Pokédex' }))),
       h('nav', { class: 'tabs-top', 'aria-label': 'Sections' }, tabLinks('tab')),
       h('div', { class: 'top-r' },
+        // The Scrapbook (GO Stamp Rallies) sits apart from the Pokédex tabs, like the game's own Scrapbook.
+        h('a', { class: ['iconbtn', 'scrapbtn', this.route.view === 'scrapbook' && 'on'], href: this.root('/scrapbook'), 'data-nav': '1',
+          title: 'Scrapbook: GO Stamp Rallies', 'aria-label': 'Scrapbook', 'aria-current': this.route.view === 'scrapbook' ? 'page' : null }, icon('stamp')),
         CFG.admin ? h('button', { class: 'iconbtn', type: 'button', title: 'Undo the last change', 'aria-label': 'Undo', onclick: () => this.undo() }, icon('undo')) : null,
         // Everyone sees the cog; on the public page it leads to the editing page (which asks you to sign in first)
         // and opens Settings there.

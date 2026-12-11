@@ -1,6 +1,7 @@
 """HTTP: the public read-only Pokédex, the admin editor, and the JSON API.
 
-Public (no login):  GET  {base}/  /wishlist  /trade  /backgrounds  /stats  /<dex>   GET {base}/api/dataset  /api/facts/<dex>
+Public (no login):  GET  {base}/  /wishlist  /trade  /backgrounds  /stats  /scrapbook  /<dex>
+                   GET {base}/api/dataset  /api/facts/<dex>  /api/scrapbook
 Admin (login):      GET  {base}/admin/...                             POST {base}/api/admin/...
 Everything that changes data is a POST under /api/admin/, checked for a session, Origin and a CSRF token.
 """
@@ -21,13 +22,14 @@ from . import __version__, catalog, config, services
 from .auth import COOKIE, SESSION_SECONDS, Auth
 from .dataset import DatasetCache
 from .pokedex_facts import Facts
+from .rallies import Rallies
 from .db import Database
 from .services import Invalid
 from .sprites import SpriteIndex
 
 log = logging.getLogger("godex")
 STATIC = pathlib.Path(__file__).resolve().parent / "static"
-PAGE_RE = re.compile(r"/(|wishlist|trade|backgrounds|stats|\d{1,4})/?")
+PAGE_RE = re.compile(r"/(|wishlist|trade|backgrounds|stats|scrapbook|\d{1,4})/?")
 CSP = ("default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; "
        "manifest-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'")
 
@@ -44,6 +46,7 @@ def create_app(cfg: config.Config | None = None) -> FastAPI:
     sprites = SpriteIndex(cfg.sprites_dir)
     cache = DatasetCache(db, sprites)
     facts = Facts(cfg.pokeapi_db)
+    rallies = Rallies(cfg.rallies_path)
     auth = Auth(cfg)
     index_html = (STATIC / "index.html").read_text(encoding="utf-8")
     static_version = _static_version()
@@ -177,6 +180,9 @@ def create_app(cfg: config.Config | None = None) -> FastAPI:
             have = q("SELECT count(DISTINCT background_id) FROM entries WHERE background_id IS NOT NULL AND registered = 1")
             total = q("SELECT count(*) FROM backgrounds")
             title, desc = f"{whose}Backgrounds", f"{have} of {total} location and special backgrounds."
+        elif rest == "scrapbook":
+            got = q("SELECT count(*) FROM rally_stamps")
+            title, desc = f"{whose}Scrapbook", f"GO Stamp Rallies: {got} stamp{'s' if got != 1 else ''} collected, with every stamp's coordinates."
         elif rest == "stats":
             title, desc = f"{whose}Pokédex stats", "Collection progress: Pokédex, shiny, Shadow, lucky, XXL, costumes and more."
         elif rest.isdigit():
@@ -276,6 +282,16 @@ def create_app(cfg: config.Config | None = None) -> FastAPI:
             return JSONResponse({"facts": None}, headers={"Cache-Control": "private, max-age=3600"})
         return JSONResponse({"facts": found}, headers={"Cache-Control": "private, max-age=86400"})
 
+    def scrapbook_response(private: bool):
+        with db.read() as conn:
+            mine = services.scrapbook(conn, private)
+        return JSONResponse({"rallies": rallies.doc().get("rallies", []), "updated": rallies.doc().get("updated"), **mine},
+                            headers={"Cache-Control": "private, no-store" if private else "no-cache"})
+
+    @get(BASE + "/api/scrapbook")
+    def scrapbook():
+        return scrapbook_response(private=False)
+
     @get(BASE + "/api/health")
     def health():
         with db.read() as conn:
@@ -359,6 +375,23 @@ def create_app(cfg: config.Config | None = None) -> FastAPI:
         return await write(lambda conn, batch: services.set_species_record(
             conn, batch, data.get("dex"), str(data.get("record")), data.get("value")))
 
+    @get(BASE + "/api/admin/scrapbook")
+    def admin_scrapbook():
+        return scrapbook_response(private=True)
+
+    @app.post(BASE + "/api/admin/stamps")
+    async def stamps_save(request: Request):
+        data = await body(request)
+        return await write(lambda conn, batch: {"changed": services.set_stamps(
+            conn, batch, rallies, data.get("rally_id"), data.get("stamp_ids"), data.get("how"),
+            data.get("friend", ""), data.get("got_on"))})
+
+    @app.post(BASE + "/api/admin/rally-reward")
+    async def rally_reward(request: Request):
+        data = await body(request)
+        return await write(lambda conn, batch: services.set_rally_reward(
+            conn, batch, rallies, data.get("rally_id"), data.get("reward_id"), data.get("claimed"), data.get("claimed_on")))
+
     @app.post(BASE + "/api/admin/wishes")
     async def wish_create(request: Request):
         data = await body(request)
@@ -431,7 +464,7 @@ def create_app(cfg: config.Config | None = None) -> FastAPI:
             conn = db.connect()
             try:
                 conn.execute("BEGIN IMMEDIATE")
-                report = services.import_collection(conn, batch, data.get("data"), str(data.get("mode", "merge")))
+                report = services.import_collection(conn, batch, data.get("data"), str(data.get("mode", "merge")), rallies)
                 if dry:
                     conn.execute("ROLLBACK")
                 else:

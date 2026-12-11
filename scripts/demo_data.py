@@ -13,6 +13,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 from godex import config, services  # noqa: E402
 from godex.db import Database  # noqa: E402
+from godex.rallies import Rallies  # noqa: E402
 
 cfg = config.load()
 if not (str(cfg.data_dir).rstrip("/").endswith(("var-dev", "var-demo")) or os.environ.get("DEX_DEMO") == "1"):
@@ -133,6 +134,25 @@ with db.write() as conn:
         if drnd.random() < (0.12 if shiny else 0.55):
             services.save_entry(conn, batch, {"variant_id": vid, "registered": 1, "owned": drnd.choice((1, 1, 2)),
                                               "source": "demo"})
+
+    # A Scrapbook: one Tokyo rally done, the Pokémon Centers and some Poké Lids under way, a gift or two.
+    rallies = Rallies(cfg.rallies_path)
+    for r in rallies.doc()["rallies"]:
+        stamps = [(g["name"], s["id"]) for g in r["groups"] for s in g["stamps"]]
+        if r["id"] == "tokyo-minato":
+            services.set_stamps(conn, batch, rallies, r["id"], [s for _, s in stamps], "self", got_on="2026-05-03")
+            services.set_rally_reward(conn, batch, rallies, r["id"], "", True, "2026-05-03")
+        elif r["id"] == "pokemon-center-2026":
+            services.set_stamps(conn, batch, rallies, r["id"], [s for _, s in stamps[3:10]], "self", got_on="2026-10-18")
+            services.set_stamps(conn, batch, rallies, r["id"], [stamps[0][1]], "gift", "Brock", "2026-11-02")
+        elif r["id"] == "poke-lid":
+            for group, n in (("Hokkaido", 6), ("Kyoto", 2), ("Okinawa", 3)):
+                ids = [s for g, s in stamps if g == group][:n]
+                services.set_stamps(conn, batch, rallies, r["id"], ids, "self", got_on="2026-08-14")
+            services.set_rally_reward(conn, batch, rallies, r["id"], "Hokkaido#1", True)
+        elif r["id"] == "pokexciting-asia-pacific":
+            services.set_stamps(conn, batch, rallies, r["id"], [stamps[2][1]], "self", got_on="2026-11-08")
+            services.set_stamps(conn, batch, rallies, r["id"], [stamps[1][1]], "gift", "Misty", "2026-09-20")
 
     # A wishlist this kind of trainer would keep: missing shinies, a few perfect or special ones.
     have = {r[0] for r in q("SELECT DISTINCT variant_id FROM entries WHERE owned > 0")}

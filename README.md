@@ -42,6 +42,10 @@ trainer who plays most events). Anyone can edit it at `/dex/admin`, and it reset
 * **Trade** page: what you can offer (with quantities) next to what you are looking for, plus "copy as text".
 * **Backgrounds**: every location and special background in the game as a gallery, the ones you have in colour
   with the Pokémon that carry them. A Pokémon with a background shows the artwork behind it, like the game does.
+* **Scrapbook** for GO Stamp Rallies, on its own page behind the stamp button like the game's Scrapbook: every rally
+  with its stamps (PokéStops) and their coordinates. Mark each stamp collected yourself or gifted (who sent it stays
+  private), see how many rewards are ready (only stamps you collect yourself count, as in the game) and tick them
+  off as claimed. Copy one stamp's coordinates, or a whole route of the stamps still to collect.
 * **Pokédex entry** on each Pokémon page: category, entry text, height, weight and gender ratio, with the form's own
   height and weight for regional forms and Megas (optional, from a local PokeAPI copy; see Pokémon data).
 * **Stats**: Pokédex, shiny, Shadow, Purified, lucky, perfect, XXL/XXS, costumes, forms, Megas,
@@ -66,8 +70,8 @@ trainer who plays most events). Anyone can edit it at `/dex/admin`, and it reset
 | Every background, with the Pokémon that carry it | A Pokémon with a background shows the artwork |
 | ![Stats](docs/screenshots/stats.webp) | ![Pokédex entry](docs/screenshots/pokedex-entry.webp) |
 | Stats: every number opens the matching search | Special ones and the Pokédex entry on a Pokémon's page |
-| <img src="docs/screenshots/phone.webp" alt="On a phone" width="260"> | |
-| On a phone | |
+| <img src="docs/screenshots/phone.webp" alt="On a phone" width="260"> | ![Scrapbook](docs/screenshots/scrapbook.webp) |
+| On a phone | The Scrapbook: GO Stamp Rallies with coordinates |
 
 The screenshots are from the demo. The images in them are not part of this repository (see [Images](#images)).
 
@@ -110,6 +114,10 @@ touched by that. The game-data mirrors can lag by months, so newer releases and 
 `data/overrides.json` (`species` for release flags, `new_forms` for forms by GO icon name). If something is wrong
 for your purposes (say a costume shiny that was never released), you can also untick "Counts" on that variant in the
 admin page.
+
+The Scrapbook's rallies are in `data/rallies.json`: each rally's stamps with coordinates (as published by the
+official maps and players), dates, reward and reward rule (`all` stamps, `each` stamp, or every `pairs` of stamps in
+a group, as with the Poké Lids). No game data lists rallies, so new ones are added to that file by hand.
 
 The Pokédex entry block reads an optional SQLite file built from the [PokeAPI](https://github.com/PokeAPI/pokeapi)
 CSV dump (`data/v2/csv`, BSD-3-Clause), set with `DEX_POKEAPI_DB` (default `/srv/pokeapi/pokeapi.sqlite`). It needs

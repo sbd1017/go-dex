@@ -338,3 +338,31 @@ def test_header_link_cannot_point_off_site(client):
         assert client.post("/dex/api/admin/settings", json={"link_url": bad}).status_code == 400, bad
     assert client.post("/dex/api/admin/settings", json={"link_url": "/fine/page"}).status_code == 200
     assert client.post("/dex/api/admin/settings", json={"link_url": ""}).status_code == 200
+
+
+def test_scrapbook_stamps_rewards_undo_and_export(loaded, client):
+    cfg, _ = loaded
+    d = client.get("/dex/api/scrapbook").json()
+    ids = {r["id"]: r for r in d["rallies"]}
+    assert {"tokyo-minato", "poke-lid", "pokemon-center-2026"} <= set(ids)
+    minato = [s["id"] for g in ids["tokyo-minato"]["groups"] for s in g["stamps"]]
+    r = client.post("/dex/api/admin/stamps", json={"rally_id": "tokyo-minato", "stamp_ids": minato[:2], "how": "self",
+                                                     "got_on": "2026-12-01"}).json()
+    assert r["ok"] and r["changed"] == 2
+    r = client.post("/dex/api/admin/stamps", json={"rally_id": "tokyo-minato", "stamp_ids": [minato[2]], "how": "gift",
+                                                     "friend": "Misty"}).json()
+    assert r["ok"]
+    assert client.post("/dex/api/admin/stamps", json={"rally_id": "tokyo-minato", "stamp_ids": ["nope"], "how": "self"}).status_code == 400
+    assert client.post("/dex/api/admin/rally-reward", json={"rally_id": "poke-lid", "reward_id": "Hokkaido#1", "claimed": True}).json()["ok"]
+    assert client.post("/dex/api/admin/rally-reward", json={"rally_id": "poke-lid", "reward_id": "Hokkaido#99", "claimed": True}).status_code == 400
+    public = client.get("/dex/api/scrapbook").json()
+    gift = next(s for s in public["stamps"] if s["how"] == "gift")
+    assert "friend" not in gift                                         # who sent a gift stays private
+    assert next(s for s in client.get("/dex/api/admin/scrapbook").json()["stamps"] if s["how"] == "gift")["friend"] == "Misty"
+    exp = client.get("/dex/api/admin/export.json").json()
+    assert len(exp["stamps"]) == 3 and exp["rewards"][0]["reward_id"] == "Hokkaido#1"
+    assert client.post("/dex/api/admin/undo", json={}).json()["ok"]     # undo the reward
+    assert client.get("/dex/api/scrapbook").json()["rewards"] == []
+    assert client.post("/dex/api/admin/undo", json={}).json()["ok"]     # undo the gift
+    assert len(client.get("/dex/api/scrapbook").json()["stamps"]) == 2
+    assert client.get("/dex/scrapbook").status_code == 200
