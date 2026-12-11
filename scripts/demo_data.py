@@ -5,6 +5,7 @@ DEX_DATA_DIR ends in var-dev or var-demo, or DEX_DEMO=1 is set, so it can never 
 The same seed always gives the same collection.
 """
 import contextlib
+import datetime as dt
 import os
 import pathlib
 import random
@@ -135,24 +136,47 @@ with db.write() as conn:
             services.save_entry(conn, batch, {"variant_id": vid, "registered": 1, "owned": drnd.choice((1, 1, 2)),
                                               "source": "demo"})
 
-    # A Scrapbook: one Tokyo rally done, the Pokémon Centers and some Poké Lids under way, a gift or two.
+    # A Scrapbook: a random spread over every rally (some done, some under way, some untouched), with gifts from
+    # friends and most ready rewards claimed. Its own random stream, so the rest of the demo stays the same.
+    srnd = random.Random(1225)
+    friends = ["Misty", "Brock", "Dawn", "Cilan", "Serena", "Gladion", "Lillie", "Hop", "Nemona", "Iris"]
     rallies = Rallies(cfg.rallies_path)
+    shares = [1, 1, 0.75, 0.5, 0.5, 0.25, 0]                 # two finished, some under way, one untouched
+    srnd.shuffle(shares)
+
+    def stamp_day(r):
+        first = r.get("starts") or "2025-06-01"
+        last = min(r.get("ends") or "2026-12-10", "2026-12-10")
+        a, b = (dt.date.fromisoformat(x) for x in (first, last))
+        return (a + dt.timedelta(days=srnd.randint(0, max(0, (b - a).days)))).isoformat()
+
     for r in rallies.doc()["rallies"]:
-        stamps = [(g["name"], s["id"]) for g in r["groups"] for s in g["stamps"]]
-        if r["id"] == "tokyo-minato":
-            services.set_stamps(conn, batch, rallies, r["id"], [s for _, s in stamps], "self", got_on="2026-05-03")
-            services.set_rally_reward(conn, batch, rallies, r["id"], "", True, "2026-05-03")
-        elif r["id"] == "pokemon-center-2026":
-            services.set_stamps(conn, batch, rallies, r["id"], [s for _, s in stamps[3:10]], "self", got_on="2026-10-18")
-            services.set_stamps(conn, batch, rallies, r["id"], [stamps[0][1]], "gift", "Brock", "2026-11-02")
-        elif r["id"] == "poke-lid":
-            for group, n in (("Hokkaido", 6), ("Kyoto", 2), ("Okinawa", 3)):
-                ids = [s for g, s in stamps if g == group][:n]
-                services.set_stamps(conn, batch, rallies, r["id"], ids, "self", got_on="2026-08-14")
-            services.set_rally_reward(conn, batch, rallies, r["id"], "Hokkaido#1", True)
-        elif r["id"] == "pokexciting-asia-pacific":
-            services.set_stamps(conn, batch, rallies, r["id"], [stamps[2][1]], "self", got_on="2026-11-08")
-            services.set_stamps(conn, batch, rallies, r["id"], [stamps[1][1]], "gift", "Misty", "2026-09-20")
+        groups = r["groups"]
+        if r["rule"] == "pairs":                     # Poké Lids: a handful of prefectures, a few stamps in each
+            groups = srnd.sample(groups, min(len(groups), srnd.randint(10, 16)))
+            share = None
+        else:
+            share = shares.pop() if shares else srnd.choice([0, 0.5, 1])
+            if not share:
+                continue
+        for g in groups:
+            stamps = [st["id"] for st in g["stamps"]]
+            n = round(len(stamps) * share) if share else srnd.randint(1, min(len(stamps), 7))
+            for sid in srnd.sample(stamps, n):
+                gift = share != 1 and srnd.random() < 0.18
+                services.set_stamps(conn, batch, rallies, r["id"], [sid], "gift" if gift else "self",
+                                    srnd.choice(friends) if gift else "", stamp_day(r))
+        mine = {row[0] for row in q("SELECT stamp_id FROM rally_stamps WHERE rally_id = ? AND how = 'self'", r["id"])}
+        if r["rule"] == "all":
+            ready = [""] if len(mine) == sum(len(g["stamps"]) for g in r["groups"]) else []
+        elif r["rule"] == "each":
+            ready = sorted(mine)
+        else:
+            ready = [f"{g['name']}#{i}" for g in r["groups"]
+                     for i in range(1, len([x for x in g["stamps"] if x["id"] in mine]) // 2 + 1)]
+        for rid in ready:
+            if srnd.random() < 0.8:
+                services.set_rally_reward(conn, batch, rallies, r["id"], rid, True, stamp_day(r))
 
     # A wishlist this kind of trainer would keep: missing shinies, a few perfect or special ones.
     have = {r[0] for r in q("SELECT DISTINCT variant_id FROM entries WHERE owned > 0")}
