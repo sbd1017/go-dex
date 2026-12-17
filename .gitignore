@@ -37,3 +37,6 @@ var-dev/
 id_rsa*
 id_ed25519*
 .DS_Store
+
+# GO stamper artwork: kept on the server, not in Git (see godex/static/img/README.md)
+godex/static/img/stamper.png

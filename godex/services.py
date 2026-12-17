@@ -480,7 +480,7 @@ def _put_stamp(conn, row: dict | None, rally_id, stamp_id):
                      (row["rally_id"], row["stamp_id"], row["how"], row.get("friend") or "", row.get("got_on")))
 
 
-def set_stamps(conn, batch, rallies, rally_id, stamp_ids, how, friend="", got_on=None) -> int:
+def set_stamps(conn, batch, rallies, rally_id, stamp_ids, how, friend="", got_on=None, *, _allow_legacy=False) -> int:
     """Mark stamps of one rally as collected yourself ('self'), gifted ('gift'), or not had (how None)."""
     rally_id = str(rally_id or "")
     if not rallies.has(rally_id):
@@ -493,7 +493,8 @@ def set_stamps(conn, batch, rallies, rally_id, stamp_ids, how, friend="", got_on
     rally = rallies.get(rally_id)
     changed = 0
     for sid in dict.fromkeys(str(x) for x in stamp_ids):
-        if rallies.stamp_group(rally_id, sid) is None:
+        legacy = rallies.legacy_candidates(rally_id, sid) if _allow_legacy else []
+        if rallies.stamp_group(rally_id, sid) is None and not legacy:
             raise Invalid(f"Unknown stamp: {sid}")
         before = _stamp_row(conn, rally_id, sid)
         after = ({"rally_id": rally_id, "stamp_id": sid, "how": how, "friend": friend,
@@ -501,11 +502,38 @@ def set_stamps(conn, batch, rallies, rally_id, stamp_ids, how, friend="", got_on
         if before == after:
             continue
         _put_stamp(conn, after, rally_id, sid)
-        name = next(st["name"] for g in rally["groups"] for st in g["stamps"] if st["id"] == sid)
+        name = (f"{legacy[0]['name']} (prefecture unresolved)" if legacy else
+                next(st["name"] for g in rally["groups"] for st in g["stamps"] if st["id"] == sid))
         state = {"self": "collected", "gift": f"gift{' from ' + friend if friend else ''}", None: "not had"}[how]
         record(conn, batch, "update" if before and after else "insert" if after else "delete", "rally_stamps",
                f"{rally_id}|{sid}", before, after, f"Stamp {name} ({rally['name']}): {state}")
         changed += 1
+    return changed
+
+
+def resolve_stamp(conn, batch, rallies, rally_id, stamp_id, stamp_ids) -> int:
+    """Assign a preserved shared record explicitly, without overwriting any newer collection record.
+
+    The caller's write transaction makes the assignment and removal atomic. Audit rows allow undo to
+    restore the original unresolved record, including its private sender and historical date.
+    """
+    rally_id, stamp_id = str(rally_id or ""), str(stamp_id or "")
+    candidates = {s["id"] for s in rallies.legacy_candidates(rally_id, stamp_id)}
+    before = _stamp_row(conn, rally_id, stamp_id)
+    if not candidates or not before:
+        raise Invalid("That stamp no longer needs a prefecture. Reload the Scrapbook.")
+    if not isinstance(stamp_ids, list) or not stamp_ids or len(stamp_ids) > len(candidates):
+        raise Invalid("Choose the matching stamp locations")
+    if any(not isinstance(sid, str) or sid not in candidates for sid in stamp_ids):
+        raise Invalid("Choose only locations belonging to this old stamp")
+    targets = list(dict.fromkeys(stamp_ids))
+    if any(_stamp_row(conn, rally_id, sid) for sid in targets):
+        raise Invalid("A selected stamp already has a record. Nothing was overwritten.")
+    changed = set_stamps(conn, batch, rallies, rally_id, targets, before["how"],
+                         before["friend"], before["got_on"])
+    _put_stamp(conn, None, rally_id, stamp_id)
+    record(conn, batch, "delete", "rally_stamps", f"{rally_id}|{stamp_id}", before, None,
+           f"Resolved stamp {stamp_id}: {', '.join(targets)}")
     return changed
 
 
@@ -526,14 +554,28 @@ def set_rally_reward(conn, batch, rallies, rally_id, reward_id, claimed, claimed
            f"{rally['name']}{': ' + reward_id if reward_id else ''}: reward {'claimed' if after else 'not claimed'}")
 
 
-def scrapbook(conn, private: bool) -> dict:
+def scrapbook(conn, private: bool, rallies=None) -> dict:
     """Your stamps and claimed rewards. The friend a gift came from is private."""
     stamps = [dict(r) for r in conn.execute("SELECT * FROM rally_stamps ORDER BY rally_id, stamp_id")]
+    unresolved = []
+    if rallies is not None:
+        active = []
+        for st in stamps:
+            candidates = rallies.legacy_candidates(st["rally_id"], st["stamp_id"])
+            if candidates:
+                if private:
+                    unresolved.append({**st, "candidates": candidates})
+            else:
+                active.append(st)
+        stamps = active
     if not private:
         for st in stamps:
             st.pop("friend", None)
-    return {"stamps": stamps,
-            "rewards": [dict(r) for r in conn.execute("SELECT * FROM rally_rewards ORDER BY rally_id, reward_id")]}
+    result = {"stamps": stamps,
+              "rewards": [dict(r) for r in conn.execute("SELECT * FROM rally_rewards ORDER BY rally_id, reward_id")]}
+    if private and rallies is not None:
+        result["unresolved_stamps"] = unresolved
+    return result
 
 
 def get_settings(conn) -> dict:
@@ -766,7 +808,7 @@ def _import_scrapbook(conn, batch, rallies, data: dict, mode: str, report: dict)
     if mode == "replace":
         for r in conn.execute("SELECT rally_id, stamp_id FROM rally_stamps").fetchall():
             if rallies.has(r[0]):
-                set_stamps(conn, batch, rallies, r[0], [r[1]], None)
+                set_stamps(conn, batch, rallies, r[0], [r[1]], None, _allow_legacy=True)
         for r in conn.execute("SELECT rally_id, reward_id FROM rally_rewards").fetchall():
             if rallies.has(r[0]):
                 set_rally_reward(conn, batch, rallies, r[0], r[1], False)
@@ -775,7 +817,8 @@ def _import_scrapbook(conn, batch, rallies, data: dict, mode: str, report: dict)
             cur = _stamp_row(conn, st["rally_id"], st["stamp_id"])
             if cur and cur["how"] == "self":
                 continue
-            set_stamps(conn, batch, rallies, st["rally_id"], [st["stamp_id"]], st["how"], st.get("friend", ""), st.get("got_on"))
+            set_stamps(conn, batch, rallies, st["rally_id"], [st["stamp_id"]], st["how"], st.get("friend", ""),
+                       st.get("got_on"), _allow_legacy=True)
         except bad as exc:
             report["skipped"].append(f"stamp {st.get('rally_id') if isinstance(st, dict) else '?'}: {exc}")
     for rw in data.get("rewards") or []:

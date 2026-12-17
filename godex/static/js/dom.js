@@ -27,7 +27,7 @@ export function append(el, children) {
 
 export function icon(name, cls = '') {
   const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-  svg.setAttribute('class', `ic ${cls}`.trim());
+  svg.setAttribute('class', `ic ${name === 'stamp' ? 'ic-stamp ' : ''}${cls}`.trim());
   svg.setAttribute('aria-hidden', 'true');
   const use = document.createElementNS('http://www.w3.org/2000/svg', 'use');
   use.setAttribute('href', `#i-${name}`);

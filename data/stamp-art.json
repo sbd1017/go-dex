@@ -1,0 +1,2710 @@
+{
+  "source": "PokeMiners/pogo_assets game asset mirror; artwork belongs to its respective rights holders. Files are downloaded for the local installation and are not included in Git.",
+  "assets": {
+    "stamp_amoonguss_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_amoonguss_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_amoonguss_01.png",
+      "git_blob_sha": "35d06a2731d5f689ca10c4c9bcf40c1c8aec6467"
+    },
+    "stamp_ampharos_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_ampharos_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_ampharos_01.png",
+      "git_blob_sha": "b0397e7b5f6de88f1ed888db4a2a13a5bb656def"
+    },
+    "stamp_blastoise_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_blastoise_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_blastoise_01.png",
+      "git_blob_sha": "ee029de89ffb67593f91215028eb286efea56670"
+    },
+    "stamp_blastoise_02.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_blastoise_02.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_blastoise_02.png",
+      "git_blob_sha": "c4964166f9150c688f1f81c1b121a37abc948dd4"
+    },
+    "stamp_blastoise_03.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_blastoise_03.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_blastoise_03.png",
+      "git_blob_sha": "1e968d740c07e7f5b23f69a16714112b686c5017"
+    },
+    "stamp_blastoise_04.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_blastoise_04.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_blastoise_04.png",
+      "git_blob_sha": "6e529c374ca44b104799a935cd88d0ec8cee757b"
+    },
+    "stamp_blastoise_05.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_blastoise_05.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_blastoise_05.png",
+      "git_blob_sha": "7177e1de689b93cbcda44741e4c376a3939ac7a3"
+    },
+    "stamp_blastoise_06.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_blastoise_06.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_blastoise_06.png",
+      "git_blob_sha": "b6984de3f4d0a4a9602ad81ad1457fbae4b01764"
+    },
+    "stamp_bulbasaur_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_bulbasaur_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_bulbasaur_01.png",
+      "git_blob_sha": "ce3b7a2ede0930f9e41d9084d64e7b041d931151"
+    },
+    "stamp_cableCar_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_cableCar_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_cableCar_01.png",
+      "git_blob_sha": "96e03aef10b440113c7dce9ebe6cc29811c353aa"
+    },
+    "stamp_charizard_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charizard_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charizard_01.png",
+      "git_blob_sha": "ab0d084cd87d6755ff58e74af8885cc46ba75401"
+    },
+    "stamp_charizard_02.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charizard_02.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charizard_02.png",
+      "git_blob_sha": "2725c5c636eecbd8943d85a1dbf6a406df8858cf"
+    },
+    "stamp_charizard_03.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charizard_03.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charizard_03.png",
+      "git_blob_sha": "486a7040c50dc93a47fdb51cce0a7b0be63b0f76"
+    },
+    "stamp_charizard_04.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charizard_04.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charizard_04.png",
+      "git_blob_sha": "d4457ebea6f8bc881b18bb6c185ec3f8fd70d20c"
+    },
+    "stamp_charizard_jetpack_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charizard_jetpack_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charizard_jetpack_01.png",
+      "git_blob_sha": "b43df55a5d268bae56e4e9888cab14f2103a6d77"
+    },
+    "stamp_charizard_megax_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charizard_megax_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charizard_megax_01.png",
+      "git_blob_sha": "852314278d5f062d60e4737a8c53ff4da567bea8"
+    },
+    "stamp_charizard_megax_02.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charizard_megax_02.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charizard_megax_02.png",
+      "git_blob_sha": "8c14b96de48cb7007742178e849a14248b57d33e"
+    },
+    "stamp_charizard_megax_03.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charizard_megax_03.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charizard_megax_03.png",
+      "git_blob_sha": "f26813d4fce0f51ba23da861ed667bf545abb4c9"
+    },
+    "stamp_charizard_megax_04.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charizard_megax_04.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charizard_megax_04.png",
+      "git_blob_sha": "50f12358845ab4634c0c52b39cd187de00a66be0"
+    },
+    "stamp_charizard_megay_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charizard_megay_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charizard_megay_01.png",
+      "git_blob_sha": "f94e6f73d21caf8505da749dba16c4818859a454"
+    },
+    "stamp_charizard_megay_02.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charizard_megay_02.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charizard_megay_02.png",
+      "git_blob_sha": "aea032d408d9b4535a1a1e5f2d810d1ed49e71e3"
+    },
+    "stamp_charizard_megay_03.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charizard_megay_03.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charizard_megay_03.png",
+      "git_blob_sha": "002b6413ebd36815ffbd0e645607dca166c1b449"
+    },
+    "stamp_charizard_megay_04.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charizard_megay_04.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charizard_megay_04.png",
+      "git_blob_sha": "86e5f4157d501b297f4435f30b3b182d427d7dcf"
+    },
+    "stamp_charmander_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charmander_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charmander_01.png",
+      "git_blob_sha": "189d5c06384a46a16ec4dc7d6c7da1a3e4622ed5"
+    },
+    "stamp_charmander_02.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charmander_02.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charmander_02.png",
+      "git_blob_sha": "be3f09bf07a6ad02b17cfd6786dad06b1cfc2866"
+    },
+    "stamp_charmander_03.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charmander_03.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charmander_03.png",
+      "git_blob_sha": "99357f7178f0d1288fa16cbdcf8d113fcce8f159"
+    },
+    "stamp_charmander_04.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charmander_04.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charmander_04.png",
+      "git_blob_sha": "ef87931692138c8b3ed3c87924904924d388c645"
+    },
+    "stamp_charmander_05.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charmander_05.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charmander_05.png",
+      "git_blob_sha": "2833fc27af9c589542b930d8a163d87dbae90d35"
+    },
+    "stamp_charmander_06.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charmander_06.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charmander_06.png",
+      "git_blob_sha": "50f0f2a380e0075e522cc943e95454d46de1b348"
+    },
+    "stamp_charmeleon_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charmeleon_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charmeleon_01.png",
+      "git_blob_sha": "27c72ff075ca6ed15a42f2603ef6dbec32328e2a"
+    },
+    "stamp_charmeleon_02.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charmeleon_02.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charmeleon_02.png",
+      "git_blob_sha": "1d277593fe6b87c99d57a94677ca1139404d73b0"
+    },
+    "stamp_charmeleon_03.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_charmeleon_03.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_charmeleon_03.png",
+      "git_blob_sha": "3ea0e9a73062e724f0394b4980ac512aac2a3484"
+    },
+    "stamp_ditto_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_ditto_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_ditto_01.png",
+      "git_blob_sha": "fce17a6def8111de69a6652a4a3dbda9f9b6630e"
+    },
+    "stamp_dragonite_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_dragonite_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_dragonite_01.png",
+      "git_blob_sha": "058b8544604112ed9bc4bc96fb9dd8cdfca640c6"
+    },
+    "stamp_drifloon_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_drifloon_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_drifloon_01.png",
+      "git_blob_sha": "7398db05e57be3e9b26aa3adfff6a0d18c6d8a55"
+    },
+    "stamp_duskull_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_duskull_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_duskull_01.png",
+      "git_blob_sha": "0380256fd404a38fe522a66c14cc4e29dad0b494"
+    },
+    "stamp_eevee_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_eevee_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_eevee_01.png",
+      "git_blob_sha": "c9d2c50d8de7b87222892e44ae51dd120a785778"
+    },
+    "stamp_eevee_02.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_eevee_02.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_eevee_02.png",
+      "git_blob_sha": "99d2844469c1c56a911e7009b09c34f5a507ea98"
+    },
+    "stamp_eevee_03.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_eevee_03.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_eevee_03.png",
+      "git_blob_sha": "e2ddacb8974f2f18bca081f5cce1fc0446791e8f"
+    },
+    "stamp_eevee_04.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_eevee_04.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_eevee_04.png",
+      "git_blob_sha": "10db9001ee46e1f4b4af620a2a0cd3ace2cef6f5"
+    },
+    "stamp_eevee_05.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_eevee_05.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_eevee_05.png",
+      "git_blob_sha": "46fd821fcd064f692babdf53d8fdc18f170518d7"
+    },
+    "stamp_eevee_06.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_eevee_06.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_eevee_06.png",
+      "git_blob_sha": "58edd859d0c8e8a4dbd924bf8550ef282dc37132"
+    },
+    "stamp_eevee_07.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_eevee_07.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_eevee_07.png",
+      "git_blob_sha": "79942d632d6dd93addd03347c62035b3bc7bc25a"
+    },
+    "stamp_eevee_08.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_eevee_08.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_eevee_08.png",
+      "git_blob_sha": "561432c91941054390ca05f7c2299ead341a93e3"
+    },
+    "stamp_eevee_09.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_eevee_09.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_eevee_09.png",
+      "git_blob_sha": "137c95ed409f2a401b159596cd7440f01d69337e"
+    },
+    "stamp_eevee_10.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_eevee_10.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_eevee_10.png",
+      "git_blob_sha": "dc5fe889d6ac945b41363127f7f4c5064f69c9a1"
+    },
+    "stamp_elekid_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_elekid_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_elekid_01.png",
+      "git_blob_sha": "cbd619161dcd323b7bf7a43e1f85c68c901c2a92"
+    },
+    "stamp_exeggutor_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_exeggutor_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_exeggutor_01.png",
+      "git_blob_sha": "d186302d0cda8ae1cbc9e5ad54eb65ac5c457ce7"
+    },
+    "stamp_exeggutor_alolan_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_exeggutor_alolan_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_exeggutor_alolan_01.png",
+      "git_blob_sha": "5ddb9b6c1438aa138da67007c7c23141b4c2aadd"
+    },
+    "stamp_ferrothorn_planet_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_ferrothorn_planet_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_ferrothorn_planet_01.png",
+      "git_blob_sha": "93ec3fd115776e8e31d3e3634ac9696145b663c2"
+    },
+    "stamp_flamigo_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_flamigo_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_flamigo_01.png",
+      "git_blob_sha": "61ae9ea767a158a70d49507429fabed8e7952cf5"
+    },
+    "stamp_flamigo_02.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_flamigo_02.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_flamigo_02.png",
+      "git_blob_sha": "4609e856075685e70891c0704cf6df4a8a242177"
+    },
+    "stamp_flamigo_03.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_flamigo_03.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_flamigo_03.png",
+      "git_blob_sha": "11b116f4b5162c5fdfeb3da2b41589cae25576ec"
+    },
+    "stamp_flamigo_04.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_flamigo_04.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_flamigo_04.png",
+      "git_blob_sha": "b1315087ef19cbac8d1a45b71329597a710e1724"
+    },
+    "stamp_gen1_starters.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_gen1_starters.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_gen1_starters.png",
+      "git_blob_sha": "97ee6f7121093c68d0311b5dccd2f1f402e06f13"
+    },
+    "stamp_gowa2026_mexicocity_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_gowa2026_mexicocity_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_gowa2026_mexicocity_NoLabel.png",
+      "git_blob_sha": "4641f2ea01631c1c0d2848b8c70ba9536c7ffbbb"
+    },
+    "stamp_gowa2026_sendai_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_gowa2026_sendai_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_gowa2026_sendai_NoLabel.png",
+      "git_blob_sha": "54baaaa66c0b3cdd120feaf5c1589932fd04a604"
+    },
+    "stamp_greninja_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_greninja_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_greninja_01.png",
+      "git_blob_sha": "acd4aa90a23833d71fbe1bae687d85ba314e1067"
+    },
+    "stamp_grimmsnarl_nagasaki_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_grimmsnarl_nagasaki_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_grimmsnarl_nagasaki_NoLabel.png",
+      "git_blob_sha": "60cab8bf425d6379a874297bf077650460be8cd0"
+    },
+    "stamp_gyarados_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_gyarados_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_gyarados_01.png",
+      "git_blob_sha": "a9167ce9f5cd78772b701890e95ed0253c09e114"
+    },
+    "stamp_hawlucha_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_hawlucha_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_hawlucha_01.png",
+      "git_blob_sha": "cf3bcf73778368ba4a644935811c4a87ac5d8a91"
+    },
+    "stamp_impidimp_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_impidimp_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_impidimp_01.png",
+      "git_blob_sha": "769224c582a1726d6b18b225c5633be715a4e2aa"
+    },
+    "stamp_impidimp_02.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_impidimp_02.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_impidimp_02.png",
+      "git_blob_sha": "82b03858a6628b6c53fb28696d2227585d37143c"
+    },
+    "stamp_incineroar_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_incineroar_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_incineroar_01.png",
+      "git_blob_sha": "dfacb2ff263c9b3e928bdf224581a52a6fd9f6d3"
+    },
+    "stamp_kirlia_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_kirlia_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_kirlia_01.png",
+      "git_blob_sha": "a1196462af446a8a7cf3fcc1d9158659fd944936"
+    },
+    "stamp_lapras_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_lapras_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_lapras_01.png",
+      "git_blob_sha": "49cea435890a7090b2c4baab08e8802221e56cb9"
+    },
+    "stamp_lapras_02.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_lapras_02.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_lapras_02.png",
+      "git_blob_sha": "554a97c1584ba0cb699c43c4bfc162343ba56b8a"
+    },
+    "stamp_lapras_03.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_lapras_03.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_lapras_03.png",
+      "git_blob_sha": "a75bf4e6d1b7817bf6ca10167422ce3714a66ece"
+    },
+    "stamp_lunatone_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_lunatone_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_lunatone_01.png",
+      "git_blob_sha": "c4ee826d220ef289339351e065b9847e0810e3c7"
+    },
+    "stamp_mew_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_mew_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_mew_01.png",
+      "git_blob_sha": "4a616ac1f13006b530bc75d64069e8b692eb662e"
+    },
+    "stamp_morgrem_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_morgrem_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_morgrem_01.png",
+      "git_blob_sha": "0cc7cfde8104f09201dc336073e6e421ea830462"
+    },
+    "stamp_morgrem_02.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_morgrem_02.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_morgrem_02.png",
+      "git_blob_sha": "7deceaa106992833f407ad7d002aa14d3d2bd0ef"
+    },
+    "stamp_numel_planet_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_numel_planet_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_numel_planet_01.png",
+      "git_blob_sha": "86d718b6e6e053ea271300aabf05edd45e6da517"
+    },
+    "stamp_oddish_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_oddish_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_oddish_01.png",
+      "git_blob_sha": "bc17194d2dc9d99261a5300468e60a5dc58b963a"
+    },
+    "stamp_phanpy_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_phanpy_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_phanpy_01.png",
+      "git_blob_sha": "02047f5ddba23f7b893cd8a066fcbf0f6c70b9dc"
+    },
+    "stamp_pikachu_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_pikachu_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_pikachu_01.png",
+      "git_blob_sha": "da42983cb9d60e30913861f8cc4c3359498577e9"
+    },
+    "stamp_pikachu_02.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_pikachu_02.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_pikachu_02.png",
+      "git_blob_sha": "275a62ca85290bd6a68745ba73394b78b0fcfdcb"
+    },
+    "stamp_pikachu_03.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_pikachu_03.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_pikachu_03.png",
+      "git_blob_sha": "6c75dc21ba0cfdd0f5d8984f253124e14b9fae33"
+    },
+    "stamp_pikachu_04.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_pikachu_04.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_pikachu_04.png",
+      "git_blob_sha": "906095619bac9dcfe0dba1f008cdfbe1109228c6"
+    },
+    "stamp_pikachu_05.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_pikachu_05.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_pikachu_05.png",
+      "git_blob_sha": "ffae2a0d7a9e85e4ce6a03ced2682f67c2429d54"
+    },
+    "stamp_pikachu_06.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_pikachu_06.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_pikachu_06.png",
+      "git_blob_sha": "c5a684ae5d1652fe23684c6a4e0fecb827dc6270"
+    },
+    "stamp_pikachu_07.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_pikachu_07.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_pikachu_07.png",
+      "git_blob_sha": "e27dc07388b5966d9f6c3d076d8c8b6c0021726f"
+    },
+    "stamp_pikachu_08.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_pikachu_08.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_pikachu_08.png",
+      "git_blob_sha": "51c479cf5c41b1c2a2de30e5c315b0ab69b8a7b9"
+    },
+    "stamp_pikachu_09.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_pikachu_09.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_pikachu_09.png",
+      "git_blob_sha": "7220ba12620d793edf830e270621f59e91b8a039"
+    },
+    "stamp_pikachu_10.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_pikachu_10.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_pikachu_10.png",
+      "git_blob_sha": "0e681c61d590bba6442daf60d8a5467518fd82ee"
+    },
+    "stamp_pikachu_11.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_pikachu_11.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_pikachu_11.png",
+      "git_blob_sha": "1bb527c85a12d854cadfebbb52cbe7622fa2218e"
+    },
+    "stamp_pikachu_jeju_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_pikachu_jeju_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_pikachu_jeju_01.png",
+      "git_blob_sha": "839102844c18d57ead6f552fed381f00b87d7e47"
+    },
+    "stamp_pikachu_pxp_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_pikachu_pxp_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_pikachu_pxp_01.png",
+      "git_blob_sha": "b68ea2abf3027b1af374a26b9148bd945bf348b7"
+    },
+    "stamp_pikachu_pxpwcs2026_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_pikachu_pxpwcs2026_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_pikachu_pxpwcs2026_01.png",
+      "git_blob_sha": "a27b456c2aaeee7d856aef9371699721359ac729"
+    },
+    "stamp_pikachu_wcs2026_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_pikachu_wcs2026_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_pikachu_wcs2026_01.png",
+      "git_blob_sha": "feafa18647f34489e96821e481d6e043a7c77363"
+    },
+    "stamp_sliggoo_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_sliggoo_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_sliggoo_01.png",
+      "git_blob_sha": "6b1a629ee438483a122361493477062d18141482"
+    },
+    "stamp_slowpoke_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_slowpoke_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_slowpoke_01.png",
+      "git_blob_sha": "051a8fa938a5bf1f94cfc50eb393a67a98ae4b93"
+    },
+    "stamp_smeargle_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_smeargle_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_smeargle_01.png",
+      "git_blob_sha": "c5425c40d331c202f15988def764fbd025b6f6d1"
+    },
+    "stamp_snorlax_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_snorlax_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_snorlax_01.png",
+      "git_blob_sha": "f2e726716172e81c7f8bab3897b543c2cf2668c4"
+    },
+    "stamp_spheal_planet_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_spheal_planet_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_spheal_planet_01.png",
+      "git_blob_sha": "d170dfc4cbee13929dfc17df6e14b95e3b8b376d"
+    },
+    "stamp_squirtle_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_squirtle_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_squirtle_01.png",
+      "git_blob_sha": "b9f8027ed5761514f30b8012e1eb46a9f6d0b070"
+    },
+    "stamp_squirtle_02.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_squirtle_02.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_squirtle_02.png",
+      "git_blob_sha": "daffab080888875368dd644083bf5bde3e888cbb"
+    },
+    "stamp_test.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_test.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_test.png",
+      "git_blob_sha": "917071f00de56e1593ec6fc859086c864f7e09ef"
+    },
+    "stamp_umbreon_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_umbreon_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_umbreon_01.png",
+      "git_blob_sha": "9a34aefa62b92b048c6dbaeaee8b1038fec18b7f"
+    },
+    "stamp_venusaur_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_venusaur_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_venusaur_01.png",
+      "git_blob_sha": "183ed57af80a76c31c875aecbfbabdf2d0489e5d"
+    },
+    "stamp_venusaur_02.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_venusaur_02.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_venusaur_02.png",
+      "git_blob_sha": "51574ccc9ff65897a606f927f7ecfef378ff944b"
+    },
+    "stamp_venusaur_03.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_venusaur_03.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_venusaur_03.png",
+      "git_blob_sha": "b4afa9ace46daa3a12203bfc38864f1375bab9ce"
+    },
+    "stamp_venusaur_04.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_venusaur_04.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_venusaur_04.png",
+      "git_blob_sha": "ba26db819cfa4f9fd6f134cf0c141a60b2788ddf"
+    },
+    "stamp_vileplume_01.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/stamp_vileplume_01.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/stamp_vileplume_01.png",
+      "git_blob_sha": "778ca8457695128b78d6aea6487d85895e69c030"
+    },
+    "FullColor/stamp_crossregion_blue_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_crossregion_blue_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_crossregion_blue_NoLabel.png",
+      "git_blob_sha": "b19b73524a4fadd24e4b39f8b49502e88dea1f5a"
+    },
+    "FullColor/stamp_crossregion_pink_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_crossregion_pink_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_crossregion_pink_NoLabel.png",
+      "git_blob_sha": "f51de4beff8da20e41d228adc56eef1f69ccd33a"
+    },
+    "FullColor/stamp_crossregion_red_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_crossregion_red_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_crossregion_red_NoLabel.png",
+      "git_blob_sha": "5eea33a94d41a8e71dd7e59215e7822b18585710"
+    },
+    "FullColor/stamp_crossregion_turquoise_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_crossregion_turquoise_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_crossregion_turquoise_NoLabel.png",
+      "git_blob_sha": "7ef934691ecce178048778ae84ed9b0691633905"
+    },
+    "FullColor/stamp_crossregion_yellow_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_crossregion_yellow_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_crossregion_yellow_NoLabel.png",
+      "git_blob_sha": "451e9f6c65660c5aa2fc36147555b44fece6775e"
+    },
+    "FullColor/stamp_pcf_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_pcf_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_pcf_NoLabel.png",
+      "git_blob_sha": "757fd92ba27e6ca3884b0f699c6536ff680ec99d"
+    },
+    "FullColor/stamp_pch_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_pch_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_pch_NoLabel.png",
+      "git_blob_sha": "bae5d957c83e684eb6e910602d40b973d4c59bf2"
+    },
+    "FullColor/stamp_pck_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_pck_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_pck_NoLabel.png",
+      "git_blob_sha": "053b4f9f4d02c06bc9385a8ed8d475ab36f9b6f2"
+    },
+    "FullColor/stamp_pckg_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_pckg_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_pckg_NoLabel.png",
+      "git_blob_sha": "a9b0f0cb0616cea62395b20432d73edd781fca80"
+    },
+    "FullColor/stamp_pckn_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_pckn_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_pckn_NoLabel.png",
+      "git_blob_sha": "14a7bab70bb41c00a4b26640ccb0b938768eee55"
+    },
+    "FullColor/stamp_pcm_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_pcm_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_pcm_NoLabel.png",
+      "git_blob_sha": "68246597c11781fc3768738e733a9c5ee190c6b1"
+    },
+    "FullColor/stamp_pcn_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_pcn_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_pcn_NoLabel.png",
+      "git_blob_sha": "4a75632f3d5f282230d1e4a8515f5019dc05c66e"
+    },
+    "FullColor/stamp_pco_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_pco_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_pco_NoLabel.png",
+      "git_blob_sha": "824b7a1b35731ff286cfef998fd240bd6989bbb7"
+    },
+    "FullColor/stamp_pcodx_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_pcodx_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_pcodx_NoLabel.png",
+      "git_blob_sha": "b0d26144f504c3611966f973af0a7748917312f6"
+    },
+    "FullColor/stamp_pcok_NoLabel (1).png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_pcok_NoLabel%20(1).png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_pcok_NoLabel%20(1).png",
+      "git_blob_sha": "17e4c4a7d8eb554b0cc2d03f43f3b7a354e8f6a8"
+    },
+    "FullColor/stamp_pcok_noLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_pcok_noLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_pcok_noLabel.png",
+      "git_blob_sha": "17e4c4a7d8eb554b0cc2d03f43f3b7a354e8f6a8"
+    },
+    "FullColor/stamp_pcs_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_pcs_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_pcs_NoLabel.png",
+      "git_blob_sha": "f27c0d305e6d8420335fd0958fec7dc8bef6caab"
+    },
+    "FullColor/stamp_pcsb_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_pcsb_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_pcsb_NoLabel.png",
+      "git_blob_sha": "b20260eca8ab02b00195a7766b0996cb7f57e3c0"
+    },
+    "FullColor/stamp_pcst_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_pcst_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_pcst_NoLabel.png",
+      "git_blob_sha": "73a05510ff56c52a67050f64bc2532a79085c72c"
+    },
+    "FullColor/stamp_pctb_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_pctb_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_pctb_NoLabel.png",
+      "git_blob_sha": "b92e1e61a063df2db680369d991d39e6d86498cd"
+    },
+    "FullColor/stamp_pctdx_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_pctdx_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_pctdx_NoLabel.png",
+      "git_blob_sha": "c4febc7561463b2bcf9ae8fc11306e5824e75e96"
+    },
+    "FullColor/stamp_pcth_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_pcth_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_pcth_NoLabel.png",
+      "git_blob_sha": "15412463a0ae526261043a818c1958b94b05c0f5"
+    },
+    "FullColor/stamp_pcy_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_pcy_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_pcy_NoLabel.png",
+      "git_blob_sha": "270a15d06b70ba9a509826722dc29e854e5fd795"
+    },
+    "FullColor/stamp_pgl_NoLabel.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/FullColor/stamp_pgl_NoLabel.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/FullColor/stamp_pgl_NoLabel.png",
+      "git_blob_sha": "30983c958203b8b4cc04362528f7bf90e157b4a4"
+    },
+    "CollectionIcon/stamp_citysafari_amsterdam_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_citysafari_amsterdam_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_citysafari_amsterdam_icon.png",
+      "git_blob_sha": "f4666de727838025c58c65fdb6d7f2f5e8552012"
+    },
+    "CollectionIcon/stamp_citysafari_bangkok_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_citysafari_bangkok_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_citysafari_bangkok_icon.png",
+      "git_blob_sha": "1a8aaf859a2ebde6f21020f00fd297641a2e88ad"
+    },
+    "CollectionIcon/stamp_citysafari_boston_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_citysafari_boston_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_citysafari_boston_icon.png",
+      "git_blob_sha": "5c6b1ae6a10650c24b3c075377a5d91094b362e9"
+    },
+    "CollectionIcon/stamp_citysafari_brisbane_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_citysafari_brisbane_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_citysafari_brisbane_icon.png",
+      "git_blob_sha": "fbc65702d47d3c5cd40a9bae0a148eebbe0035af"
+    },
+    "CollectionIcon/stamp_citysafari_buenosaires_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_citysafari_buenosaires_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_citysafari_buenosaires_icon.png",
+      "git_blob_sha": "982c44b69bbdaba93060c36059b4c4440522aef8"
+    },
+    "CollectionIcon/stamp_citysafari_cancun_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_citysafari_cancun_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_citysafari_cancun_icon.png",
+      "git_blob_sha": "1f63b4352bce072d226ad5e483d6bf8865b2dd0f"
+    },
+    "CollectionIcon/stamp_citysafari_lisbon_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_citysafari_lisbon_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_citysafari_lisbon_icon.png",
+      "git_blob_sha": "252db2782af7514bf45542e405e5a771fb427199"
+    },
+    "CollectionIcon/stamp_citysafari_marseille_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_citysafari_marseille_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_citysafari_marseille_icon.png",
+      "git_blob_sha": "ecc29471dddfe1a751ac84dbd3dc040d2c105d66"
+    },
+    "CollectionIcon/stamp_citysafari_miami_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_citysafari_miami_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_citysafari_miami_icon.png",
+      "git_blob_sha": "cc2a0d203db3c66507617a2f2b414aad470e459f"
+    },
+    "CollectionIcon/stamp_citysafari_munich_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_citysafari_munich_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_citysafari_munich_icon.png",
+      "git_blob_sha": "09c2606a46754231f9f948203f803e20e7b028bb"
+    },
+    "CollectionIcon/stamp_citysafari_nagasaki_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_citysafari_nagasaki_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_citysafari_nagasaki_icon.png",
+      "git_blob_sha": "4e7daf98f2202a7d6f397e9a73cc307c43e87227"
+    },
+    "CollectionIcon/stamp_citysafari_riodejaneiro_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_citysafari_riodejaneiro_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_citysafari_riodejaneiro_icon.png",
+      "git_blob_sha": "df36ec468ff5256bf6188788ff898965d12af896"
+    },
+    "CollectionIcon/stamp_citysafari_sydney_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_citysafari_sydney_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_citysafari_sydney_icon.png",
+      "git_blob_sha": "3051bf4a6692c46c34590fc963a8a6fe3325fffc"
+    },
+    "CollectionIcon/stamp_citysafari_valencia_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_citysafari_valencia_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_citysafari_valencia_icon.png",
+      "git_blob_sha": "ec016e24de31154ee4e1200527c136a5907f749d"
+    },
+    "CollectionIcon/stamp_citysafari_vancouver_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_citysafari_vancouver_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_citysafari_vancouver_icon.png",
+      "git_blob_sha": "2e0d194a79c93301c39bfc097a1d1bcba20f6b85"
+    },
+    "CollectionIcon/stamp_crossregion_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_crossregion_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_crossregion_icon.png",
+      "git_blob_sha": "71103daa7e5a07bc3a73c45269dc9b71319b5701"
+    },
+    "CollectionIcon/stamp_gowa_mexicocity_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_gowa_mexicocity_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_gowa_mexicocity_icon.png",
+      "git_blob_sha": "0801c6b436215d72dbb32f33f8f0080aea69784a"
+    },
+    "CollectionIcon/stamp_gowa_sendai_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_gowa_sendai_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_gowa_sendai_icon.png",
+      "git_blob_sha": "46b3670e67e5fd98f5186b1157e52ef879c45d36"
+    },
+    "CollectionIcon/stamp_nagasaki_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_nagasaki_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_nagasaki_icon.png",
+      "git_blob_sha": "2df902c06eb3a39af04f5fc07cfc137d085b9729"
+    },
+    "CollectionIcon/stamp_pokecenter_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_pokecenter_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_pokecenter_icon.png",
+      "git_blob_sha": "85ae55b93a2e54151a114c9fbf539c7faa080976"
+    },
+    "CollectionIcon/stamp_pokelid_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_pokelid_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_pokelid_icon.png",
+      "git_blob_sha": "d53086d10105458367db5e1d5cfbf601605de5df"
+    },
+    "CollectionIcon/stamp_pokelid_icon_jp.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_pokelid_icon_jp.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_pokelid_icon_jp.png",
+      "git_blob_sha": "e61b683244dba6ff46383bc6e1a5577a16b3dcb6"
+    },
+    "CollectionIcon/stamp_regional_malaysia_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_regional_malaysia_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_regional_malaysia_icon.png",
+      "git_blob_sha": "8e27d81b9ddfb397fe6379b29b7a134ab4d2e786"
+    },
+    "CollectionIcon/stamp_regional_phillippine_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_regional_phillippine_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_regional_phillippine_icon.png",
+      "git_blob_sha": "6f67e3e755a5ce35dc29ab7975aa6e741cb1b5ac"
+    },
+    "CollectionIcon/stamp_regional_singapore_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_regional_singapore_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_regional_singapore_icon.png",
+      "git_blob_sha": "0ad0b0d020175b969b2cfdd8adf9c19f7a799f99"
+    },
+    "CollectionIcon/stamp_regional_taiwan_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_regional_taiwan_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_regional_taiwan_icon.png",
+      "git_blob_sha": "28270fa669362343cdd6c0fb335e29aa83e7735a"
+    },
+    "CollectionIcon/stamp_regional_thailand_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_regional_thailand_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_regional_thailand_icon.png",
+      "git_blob_sha": "c1051cdacfd69219167939432a9d9ff518d1bfde"
+    },
+    "CollectionIcon/stamp_suita_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_suita_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_suita_icon.png",
+      "git_blob_sha": "d5cb69540aca9b83530568899ed99f03c37bb17b"
+    },
+    "CollectionIcon/stamp_wcspxp2026_icon.png": {
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/StampRally/CollectionIcon/stamp_wcspxp2026_icon.png",
+      "source": "https://github.com/PokeMiners/pogo_assets/blob/master/Images/StampRally/CollectionIcon/stamp_wcspxp2026_icon.png",
+      "git_blob_sha": "67aa66f31156f2603ed9b432a15f6ba8bb330bd7"
+    },
+    "PokeLid/217.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/7f513d0f647dc5adfe2e0576aedaf871_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/217/"
+    },
+    "PokeLid/218.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/f141860f843e06b962fcbd5c4d699d6e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/218/"
+    },
+    "PokeLid/214.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/98f049601f822ae15722cb1f18b781b0_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/214/"
+    },
+    "PokeLid/73.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/18709c0795ab510b4759d0a7d51bd645_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/73/"
+    },
+    "PokeLid/441.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/00de3645760fd45cc9adfdb0967ac056_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/441/"
+    },
+    "PokeLid/445.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/63d1b0ab4923f1c3cd03a928dd57d7b5_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/445/"
+    },
+    "PokeLid/324.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/de1fad5b97b1302c551d9589cad60c01_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/324/"
+    },
+    "PokeLid/307.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/8ec01130d0c20e3a3957f36e64315883_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/307/"
+    },
+    "PokeLid/70.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ea59f21d2187fb600591f5b4843bf63d_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/70/"
+    },
+    "PokeLid/60.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/cf19a848cc495397f84897ca1edb35f5_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/60/"
+    },
+    "PokeLid/221.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d6112e741a398a77436b6a4eca00b2cf_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/221/"
+    },
+    "PokeLid/187.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/acac72c0b33b4df7f2a735443fc8eacf_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/187/"
+    },
+    "PokeLid/219.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/97cab8cd9571ac26cba4a7a16bb12770_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/219/"
+    },
+    "PokeLid/191.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c196a6a082f5b38bd76fb1a6acb8b999_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/191/"
+    },
+    "PokeLid/442.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c109d6f01a11e1abe9df06af4196d73c_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/442/"
+    },
+    "PokeLid/59.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/9a5bcd8fc9acb25f4bd0f7ad5ed029ee_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/59/"
+    },
+    "PokeLid/142.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/333446f14d9d7487fd1051ed1a5564d8_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/142/"
+    },
+    "PokeLid/63.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/835ef4993bfa0a192e0f0fe4a51c13a3_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/63/"
+    },
+    "PokeLid/143.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/130ae2f0d814df1b0a14c36032523a85_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/143/"
+    },
+    "PokeLid/305.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/9c50492829220e1aa07a60b268ddfa1e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/305/"
+    },
+    "PokeLid/303.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5d4acfcb12a887332d63082b2bfcae8a_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/303/"
+    },
+    "PokeLid/215.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/a3d69726d4c689718117f62c9aef41e7_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/215/"
+    },
+    "PokeLid/141.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/37eb2bacbb680049ab0ce47cd56cb080_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/141/"
+    },
+    "PokeLid/69.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/708b89a16446446c4f4b67b89afb40b2_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/69/"
+    },
+    "PokeLid/62.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/7304ef666e025271c5f04399faf2bc07_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/62/"
+    },
+    "PokeLid/302.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/8926749b6373a6631574db18ea39adf7_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/302/"
+    },
+    "PokeLid/193.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/690d084c832f1c94f9c765c47fb5d3b4_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/193/"
+    },
+    "PokeLid/189.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ef06fc22ce5dae9e3683d8fec4a9f68e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/189/"
+    },
+    "PokeLid/190.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/171f0782befe20c0ce34ea9cf2a069ef_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/190/"
+    },
+    "PokeLid/216.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/978d53fbb05f1fc405e8f52a26325b90_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/216/"
+    },
+    "PokeLid/188.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5a324c4217960388cb12d0c412bb2ae5_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/188/"
+    },
+    "PokeLid/71.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/fdf28d6a85b570757b1a6a6045c05ace_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/71/"
+    },
+    "PokeLid/65.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/f5e2dff8844d9a78c1baca3405a0737b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/65/"
+    },
+    "PokeLid/192.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/3085ebc53a5477aed032335bdc1c5d7e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/192/"
+    },
+    "PokeLid/438.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/531b4a4ba848285085f50bb59b5a7a61_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/438/"
+    },
+    "PokeLid/306.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e37f84100e487f76745f084394ae7d07_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/306/"
+    },
+    "PokeLid/220.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/1c18c9f749dced78800c3893890d0fbc_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/220/"
+    },
+    "PokeLid/64.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c5ca9b484bde47acd0cd18e4c115eb74_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/64/"
+    },
+    "PokeLid/72.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/0ae31f4e9e07a44469e899c4f8a7c0d1_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/72/"
+    },
+    "PokeLid/439.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d6b485b2485506fb3022e809a4c2876c_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/439/"
+    },
+    "PokeLid/66.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ad2274e40919a0301047f6e809a040fd_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/66/"
+    },
+    "PokeLid/278.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/b156dff51cd08f5fedd446271f2af5cb_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/278/"
+    },
+    "PokeLid/140.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d0fd3269d1c6446d47a5d73e39c3273c_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/140/"
+    },
+    "PokeLid/61.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c9b1ca1743f22f22ec0cc61d901b5dad_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/61/"
+    },
+    "PokeLid/68.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d4e4eb2b9d3e88657aec298b6778c90d_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/68/"
+    },
+    "PokeLid/443.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/fa60bb5908c2b1825c3022acdc8aac53_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/443/"
+    },
+    "PokeLid/304.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/9e92a35e490e653f3cdbc4836a94263e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/304/"
+    },
+    "PokeLid/67.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/92f6a149a9614bf12a606d2c691f4def_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/67/"
+    },
+    "PokeLid/444.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/80d67fcbafef57060bff53c8de34985b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/444/"
+    },
+    "PokeLid/440.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/7dd1c2ca558b28c070cf52b3cf98f68d_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/440/"
+    },
+    "PokeLid/157.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/980e5418dbdef7582b162d577ad77cf7_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/157/"
+    },
+    "PokeLid/158.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/1723f48f98735fe88693db2547152835_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/158/"
+    },
+    "PokeLid/13.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/20fa066c221649e42e0aaf974678c05c_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/13/"
+    },
+    "PokeLid/262.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ceed9f9a751f47fe1f935b99da1e094e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/262/"
+    },
+    "PokeLid/258.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/17c410916387ddddbd7f807b04947683_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/258/"
+    },
+    "PokeLid/267.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/8836400faac2d8e8a399cbb3d4486759_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/267/"
+    },
+    "PokeLid/10.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/03c8da68d0400d4eaf0d9bf03d274f98_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/10/"
+    },
+    "PokeLid/270.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/f13194f5bef52f5ccefbec9e2a63045d_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/270/"
+    },
+    "PokeLid/260.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/453d04268259621cd2081a81428b81d8_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/260/"
+    },
+    "PokeLid/14.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/fd8ca30f4138a318860f226d8c6c99fc_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/14/"
+    },
+    "PokeLid/264.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ae475fe4a3bc02e9f2c71b5b530bdec9_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/264/"
+    },
+    "PokeLid/19.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ef0d3f35693fea34981a2a6c5e14104f_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/19/"
+    },
+    "PokeLid/466.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/bc9b6ce686085c3e074bd69dc23dee60_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/466/"
+    },
+    "PokeLid/268.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c1d89eb9977a98ddc9928fcc01679954_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/268/"
+    },
+    "PokeLid/323.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/078ccb34c03eff812d8749fed35e679a_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/323/"
+    },
+    "PokeLid/397.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/74be692413e89b4fec7143be21b89187_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/397/"
+    },
+    "PokeLid/11.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ce6927c9ff939ee9cb4936e6480b8333_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/11/"
+    },
+    "PokeLid/299.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/2542a462ffbb774db2a3a9c72fc44239_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/299/"
+    },
+    "PokeLid/269.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/4cabd14c034857349d2f7dbfe2c962c8_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/269/"
+    },
+    "PokeLid/426.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e0af9a218a104af4f32e4c65f047155a_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/426/"
+    },
+    "PokeLid/16.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/3de728b1129d289ee8a8cfdc453d1beb_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/16/"
+    },
+    "PokeLid/398.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d0ba56dc0960526c6c25a5e6bfaf3d09_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/398/"
+    },
+    "PokeLid/467.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/950280bab6a52375f60a30456007e6e9_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/467/"
+    },
+    "PokeLid/261.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ea457a9ac12cd61461471430fa04872e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/261/"
+    },
+    "PokeLid/266.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ad2314607356eb76b53f042d0d0c789e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/266/"
+    },
+    "PokeLid/12.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/b30c30e0cdf7b450379ca2f43faa3aac_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/12/"
+    },
+    "PokeLid/20.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/f7c29ccbcee1c86abe67c6c5df162231_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/20/"
+    },
+    "PokeLid/463.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d769d590f73bfec332de82f0a5dd7d06_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/463/"
+    },
+    "PokeLid/18.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/1500f5e64d9158b2504bff2a8b9874da_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/18/"
+    },
+    "PokeLid/21.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/b48f36c2ea4948e57d737a055d5fe47d_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/21/"
+    },
+    "PokeLid/265.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/a6b1f66c93b0ccde014798e169a62ab7_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/265/"
+    },
+    "PokeLid/464.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/05aa91a5c54fced8bdf19152189ccd66_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/464/"
+    },
+    "PokeLid/263.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/2490baa3ed8a260be964d24128fd0154_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/263/"
+    },
+    "PokeLid/15.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/9a02cf6fca246847485b2f0e17e2088a_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/15/"
+    },
+    "PokeLid/259.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/863f98fb33b3066069009fc1ca95df3a_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/259/"
+    },
+    "PokeLid/465.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/28333d9283ea549934e01301b4fe5b97_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/465/"
+    },
+    "PokeLid/17.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/54a462f0357b55fb5dfcac3067901572_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/17/"
+    },
+    "PokeLid/48.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c90a0f605f37f87cfefb496c80e8a0dc_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/48/"
+    },
+    "PokeLid/47.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/a6ba2f448a32de55a112c963c72589aa_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/47/"
+    },
+    "PokeLid/56.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/122c918889a88df0101103652da66ffc_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/56/"
+    },
+    "PokeLid/121.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/8773aebd30abe08aa9ad070610b62d93_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/121/"
+    },
+    "PokeLid/137.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/122780b137abcc24c9987cd2842f4e9e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/137/"
+    },
+    "PokeLid/44.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/196cb20d603ee6eae87932a61344e7e3_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/44/"
+    },
+    "PokeLid/123.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/495aa4a82e4831df7c4df483ec3818a8_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/123/"
+    },
+    "PokeLid/132.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/6a672a743cad949bf943ff691d54c14b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/132/"
+    },
+    "PokeLid/49.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/21ee5b603bbc503949a5160aac6211c9_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/49/"
+    },
+    "PokeLid/45.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/21dc0ec65a1eb468c86d336ad90ea120_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/45/"
+    },
+    "PokeLid/139.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e491789809d4a47d823bfe69df54712c_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/139/"
+    },
+    "PokeLid/129.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d1c747bb4e5729cfed493a58e2755d01_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/129/"
+    },
+    "PokeLid/55.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/b66498501b206eb2ec6a710f114c44bd_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/55/"
+    },
+    "PokeLid/128.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/b842dfc9874d2e09445e1fc3f38ad9ac_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/128/"
+    },
+    "PokeLid/135.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/a6650f6580df0e0e5debb154e1d26824_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/135/"
+    },
+    "PokeLid/46.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/bba07094c6513abf7611f18f842b4c11_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/46/"
+    },
+    "PokeLid/134.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e4d64849c631f1c55792c162210f83ca_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/134/"
+    },
+    "PokeLid/51.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c696ccb7c089d73174b41ab9fca770c8_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/51/"
+    },
+    "PokeLid/447.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/416bb8faf8d814dec25f300d3bf43db9_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/447/"
+    },
+    "PokeLid/54.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/6e116f60e1990858c1709d0ad7168ed0_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/54/"
+    },
+    "PokeLid/474.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/0dfe96c54ef7f6271d17c9ea3fb43e65_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/474/"
+    },
+    "PokeLid/130.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/db51e7b93287a6d4f02f087a430671d5_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/130/"
+    },
+    "PokeLid/52.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/75e862975740feba88601a636fc95395_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/52/"
+    },
+    "PokeLid/127.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/71836918b6a718ac1241f1e1cdd1ef85_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/127/"
+    },
+    "PokeLid/136.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/f153fccd4c39fd161721923ee9a1b1db_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/136/"
+    },
+    "PokeLid/50.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/879f9a0774db8f5a92918b55779f41de_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/50/"
+    },
+    "PokeLid/120.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d86f9fbdc323ccf8a44a1cc61f14cf5a_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/120/"
+    },
+    "PokeLid/53.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/cf7ba94b9548c4c34a1904f0a45ffd48_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/53/"
+    },
+    "PokeLid/133.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/322d4458c639327625e8314186014e1c_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/133/"
+    },
+    "PokeLid/122.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/0276a1166ecab2b87231d3556c765167_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/122/"
+    },
+    "PokeLid/125.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/eb65307347f95b410b10f6de91169728_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/125/"
+    },
+    "PokeLid/138.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/f1eb53fbcfe726de54e319a9741feed6_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/138/"
+    },
+    "PokeLid/57.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/31b568509d0a74bdd6d418b9107da7ea_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/57/"
+    },
+    "PokeLid/58.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/da648e1b955aa58ff9d29764c3b14098_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/58/"
+    },
+    "PokeLid/126.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e293e09c17892a05563f1b2726ed2877_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/126/"
+    },
+    "PokeLid/318.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/75d7b8121f07fb3655b214e5bc97fd10_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/318/"
+    },
+    "PokeLid/321.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/01e7a194efa8ccf1f402fd3748124ea6_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/321/"
+    },
+    "PokeLid/320.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/f472a2f36f3ef6d95fc671aa272be760_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/320/"
+    },
+    "PokeLid/322.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e2e2f0492f0c7751a975073c6ec29d61_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/322/"
+    },
+    "PokeLid/319.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/77213c59ad91f8db66797f0066bc9b6e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/319/"
+    },
+    "PokeLid/402.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/af8622d0fb9c0dcd8ae7662c09346e5f_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/402/"
+    },
+    "PokeLid/401.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/756596314ba4cb80fcddec5aacd40fa7_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/401/"
+    },
+    "PokeLid/400.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c09268e65f3623546d6818d5ad41f872_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/400/"
+    },
+    "PokeLid/403.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/682832fc77641227f5f45a0ba883c392_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/403/"
+    },
+    "PokeLid/399.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d83e17697e33d9ed20040ea92890fa38_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/399/"
+    },
+    "PokeLid/369.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/0f579224c6b8b65ba3e6230a35d0401d_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/369/"
+    },
+    "PokeLid/283.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/0f281a785f667a4ee9bac0d93500476a_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/283/"
+    },
+    "PokeLid/248.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/1adfd8a3e9e1b10828f4e0deefa93853_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/248/"
+    },
+    "PokeLid/460.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e2e9702c4eaa677732ff81abb89aa1c7_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/460/"
+    },
+    "PokeLid/280.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/1e3c96c981ef34d92e733c0ecf2590cb_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/280/"
+    },
+    "PokeLid/247.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/51ecc24c889978ded00d42af017a2958_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/247/"
+    },
+    "PokeLid/286.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/2b62ebefd99578ba22804a9f3d8cbd5e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/286/"
+    },
+    "PokeLid/253.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/8d9e484d1f4e4ded757f196708543042_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/253/"
+    },
+    "PokeLid/375.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/1e873a3be5ea9c32be9dc36e0e501f99_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/375/"
+    },
+    "PokeLid/374.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/472d481f4f93133c377f8e220abc5dca_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/374/"
+    },
+    "PokeLid/254.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/3260540897d76440bd153d443780999d_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/254/"
+    },
+    "PokeLid/282.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/2472c4c2415ec4c71ca043ba35fbbd1b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/282/"
+    },
+    "PokeLid/93.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/8f4823eaabb4acedd31afc1be79c0bd8_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/93/"
+    },
+    "PokeLid/458.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/24d020c935a2ad0492a860df592cb9f2_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/458/"
+    },
+    "PokeLid/370.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/80227c9271b9281cb486741200d56324_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/370/"
+    },
+    "PokeLid/94.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/b65e0102732f5ec6a2473bd0372bb6c3_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/94/"
+    },
+    "PokeLid/96.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c846e8317054bcfad601d9de4ed1bddb_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/96/"
+    },
+    "PokeLid/281.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/79e3301122aa9216bddd37f23732abff_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/281/"
+    },
+    "PokeLid/249.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ca3e03abbe191764b6fde926eed1a5da_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/249/"
+    },
+    "PokeLid/373.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/be6d25642a21e17dac465e21aa08372c_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/373/"
+    },
+    "PokeLid/287.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/726c846d91cf52f7516cf1e6401637b7_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/287/"
+    },
+    "PokeLid/250.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/50c29ca481ea4d2f804361c903447b30_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/250/"
+    },
+    "PokeLid/90.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/438cf3fd7fda58f2fb64fe9a8cae6d5f_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/90/"
+    },
+    "PokeLid/91.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e0030b2398b3c23c69eeb288202d02bb_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/91/"
+    },
+    "PokeLid/92.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/912960b2605434d5780a92ab51dd92b9_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/92/"
+    },
+    "PokeLid/279.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/0d3e282f7e5ed43a671c095bc963353b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/279/"
+    },
+    "PokeLid/457.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e7dc3b5a9cbd1d327172ad540f6c6b08_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/457/"
+    },
+    "PokeLid/284.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/1177578c6fc8b006e9b2e53ac8ea99cd_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/284/"
+    },
+    "PokeLid/462.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/80d89bd52e1edb0d93f1a0cdc06d4757_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/462/"
+    },
+    "PokeLid/461.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/f674a1951c9a5d26ddb126221756eca1_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/461/"
+    },
+    "PokeLid/459.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/b530a464344989e265f4a1013337ab42_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/459/"
+    },
+    "PokeLid/456.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5d9b7729ce8952e05c6fdedcbf82dcce_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/456/"
+    },
+    "PokeLid/88.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/3551920549897ca17bd2d417b3461b56_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/88/"
+    },
+    "PokeLid/376.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/9f523b52954278d31137611b04cae08f_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/376/"
+    },
+    "PokeLid/252.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/6b321ff06f50ac051b7f30760a91a093_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/252/"
+    },
+    "PokeLid/89.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/4b56f3842cbe9066c7d01f0c9df96c92_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/89/"
+    },
+    "PokeLid/454.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/31610e9bff9bfc8fdc64683e1e1bc75f_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/454/"
+    },
+    "PokeLid/95.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/482de2cc901ee6970a9196ef63fcc05b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/95/"
+    },
+    "PokeLid/371.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/72eb2c8e38d7e27e9a4df0d1b68f7458_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/371/"
+    },
+    "PokeLid/455.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/fc5fefcde24d0eaf98672ed0dc0e7abd_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/455/"
+    },
+    "PokeLid/285.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/2602675c5b001db979a74bfda76749aa_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/285/"
+    },
+    "PokeLid/251.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d2bf4080f4238cfa64011f8329c35fd1_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/251/"
+    },
+    "PokeLid/372.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/8365c7bd00bdd8d2c9a777fde01d9a6d_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/372/"
+    },
+    "PokeLid/410.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/077e657dad03480b92569da298fdd44b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/410/"
+    },
+    "PokeLid/412.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/22efba09e43fc13bf4834b0f6157cde5_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/412/"
+    },
+    "PokeLid/409.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/b7ce2257a00adad91661a580d6305fd4_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/409/"
+    },
+    "PokeLid/413.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/223f1b131033a42ab2891fecab366ef0_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/413/"
+    },
+    "PokeLid/411.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/9849d1409331da248994adbdfce3509b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/411/"
+    },
+    "PokeLid/226.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/52fdbecd02d60456608847e86f3e8964_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/226/"
+    },
+    "PokeLid/227.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e3b4858f5d9d3e0dc78c355976453448_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/227/"
+    },
+    "PokeLid/228.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/614ba5f80e044574e4f5fa79677fa37f_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/228/"
+    },
+    "PokeLid/211.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/f2dfd29ec753fb46d12d81af9736e548_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/211/"
+    },
+    "PokeLid/212.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5296fd3ea597bbc66ac66444cd22cbf3_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/212/"
+    },
+    "PokeLid/213.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/aeaf1d2fff879ae33fca2eb1ba4a69e8_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/213/"
+    },
+    "PokeLid/222.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c9284e72a57917ac1347408c2c48b8a7_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/222/"
+    },
+    "PokeLid/223.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e20be7f7c65fda5d7808a88ca8ed6d78_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/223/"
+    },
+    "PokeLid/224.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/0ca06ae099f30906d35f7061ac70f433_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/224/"
+    },
+    "PokeLid/225.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/23d6d594e7a3c463148f8a6122377134_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/225/"
+    },
+    "PokeLid/448.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/cada9697883c11b0ee2a095132e65a31_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/448/"
+    },
+    "PokeLid/98.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/4c77c6c7e731ed37ef071ab402d5c1bd_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/98/"
+    },
+    "PokeLid/99.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5a62f4b93b6a63de11a8f9ff794e48ca_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/99/"
+    },
+    "PokeLid/100.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/6f89f0fea8421c663d939f07d9d3e170_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/100/"
+    },
+    "PokeLid/101.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/f440e59f4dc8e8eb3d6dbc063c121101_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/101/"
+    },
+    "PokeLid/102.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/0a991953b4543cb86f11bc3581aae7d1_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/102/"
+    },
+    "PokeLid/103.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5ad8fe31b6a39f7b0d1dcbc4d366b54b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/103/"
+    },
+    "PokeLid/153.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/f8bada1702ac9b24058746e324095bac_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/153/"
+    },
+    "PokeLid/154.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/12cfb1b31e8a73d64c0467c702e420f7_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/154/"
+    },
+    "PokeLid/155.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/a0a9f2d7186f56fedadabc010c395e83_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/155/"
+    },
+    "PokeLid/156.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ad8932065d369c0b5ae27c3836637f61_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/156/"
+    },
+    "PokeLid/172.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/461c1ae602ab3848aaa395fd03e5fa00_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/172/"
+    },
+    "PokeLid/173.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/eb25062c31cfbbbf2e120451b3b76492_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/173/"
+    },
+    "PokeLid/23.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/dd60987af1dda49a37486a2cbcb4d407_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/23/"
+    },
+    "PokeLid/311.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/022cc45747413f97e8b5bf0873da6695_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/311/"
+    },
+    "PokeLid/312.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/680c8828351a0c325e338868e99f0a0a_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/312/"
+    },
+    "PokeLid/313.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/3a15037b379ab433f3c857ef5d2535eb_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/313/"
+    },
+    "PokeLid/314.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ac4ed4c5f7ff0704cd3e3bc890c7a217_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/314/"
+    },
+    "PokeLid/144.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/cb0b83a72c4a02d3828408438fe69c79_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/144/"
+    },
+    "PokeLid/145.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5b25c222f6dcfd8f930f37bcbc9e1d36_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/145/"
+    },
+    "PokeLid/146.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/1eb3ac5b96b69515307e7b8d461b83b7_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/146/"
+    },
+    "PokeLid/147.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/1779749989a248a4d80438774bd31c5c_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/147/"
+    },
+    "PokeLid/275.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/3d9b3d56b93482869a6a2c7474c4be35_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/275/"
+    },
+    "PokeLid/276.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/63bb2eadb08b4706570c5bee8384d345_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/276/"
+    },
+    "PokeLid/277.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/6c44395065c204322fb25c9d622810f6_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/277/"
+    },
+    "PokeLid/472.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/87a3fd9365e386e00d23128242ee50b4_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/472/"
+    },
+    "PokeLid/301.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c940415d26bf0831bbc369b7616083e1_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/301/"
+    },
+    "PokeLid/468.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/f1da1d7cec53987ff936da3fbd11f18f_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/468/"
+    },
+    "PokeLid/473.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e839dd22163b193f2e7d8c3db59ee6ec_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/473/"
+    },
+    "PokeLid/471.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5a893a52dcdef186d0629ca2c52a7546_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/471/"
+    },
+    "PokeLid/470.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/13e5c3a4028ded1bfa96f4b816bfe631_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/470/"
+    },
+    "PokeLid/469.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5bde37f1ca046581e26582ecfca9bdcd_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/469/"
+    },
+    "PokeLid/475.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ebbdbee7f35498be1af93b5dc2f8e6c2_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/475/"
+    },
+    "PokeLid/337.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/6a7679a424968fb14c2d9d0de5761ac7_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/337/"
+    },
+    "PokeLid/338.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ae37578bd4f8d92f43b00865ff9a4592_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/338/"
+    },
+    "PokeLid/421.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/a4b9ed8fd6f982a51e508d614e8bc9c7_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/421/"
+    },
+    "PokeLid/339.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/82eb8843dce5a6e807c44b4d02cac7f4_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/339/"
+    },
+    "PokeLid/417.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/01f288197426c4ecd10018babaf52ce1_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/417/"
+    },
+    "PokeLid/368.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/9144ea3aa592e063e8c206726ea9a5a1_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/368/"
+    },
+    "PokeLid/336.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/8911ceb39e882e398c2d3ce2c706e4cd_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/336/"
+    },
+    "PokeLid/341.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/aa96cff87252e9d15d1050c3dfdb32b9_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/341/"
+    },
+    "PokeLid/366.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/9dcb25b385c233d8d26af0040a30d329_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/366/"
+    },
+    "PokeLid/367.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/4d9f218970b4bfd3c8d6020a4f155050_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/367/"
+    },
+    "PokeLid/418.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/bc3a6278d1b847a6c3ee8d6a320303c8_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/418/"
+    },
+    "PokeLid/364.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/4004f0ce0f42a5ef7a83d3a2e31c2849_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/364/"
+    },
+    "PokeLid/419.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/602c4f607f16ab68a51dda3da2b63bac_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/419/"
+    },
+    "PokeLid/416.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/292964dec0cb7ddb638e94dcd4388ad1_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/416/"
+    },
+    "PokeLid/340.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/40a7836c54804faf50d4fec9edf7b2cf_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/340/"
+    },
+    "PokeLid/365.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/f25d208e515596f3044c613f8c221a7d_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/365/"
+    },
+    "PokeLid/420.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/a24ce3b6e6ded0b78634c88d850a1f93_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/420/"
+    },
+    "PokeLid/360.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/61f691b88819240129496347dde2c36b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/360/"
+    },
+    "PokeLid/359.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/9b3860d131b58b6066c6d4237d0cdb6b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/359/"
+    },
+    "PokeLid/361.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e2886e52fc662f5a6a64616a5355b250_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/361/"
+    },
+    "PokeLid/362.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e417eecf891ba9e041c137c544a8b57a_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/362/"
+    },
+    "PokeLid/363.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/1a58002d4c3745b11517f8eeae645f82_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/363/"
+    },
+    "PokeLid/350.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/dd4782c37fab19b0621283b4e8253ffa_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/350/"
+    },
+    "PokeLid/348.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e7918b84cc982219422e8d442611a8fe_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/348/"
+    },
+    "PokeLid/351.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/54b23fd2424c86f488e780a6dd137276_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/351/"
+    },
+    "PokeLid/349.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/69a0c3234cff806f768ffdd1db611679_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/349/"
+    },
+    "PokeLid/347.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/2b3b0900b7cdfb28b04ebb960c115ec9_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/347/"
+    },
+    "PokeLid/407.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/b74fd1d13c5402743ee665a0b7b52adc_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/407/"
+    },
+    "PokeLid/404.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/1e8ca4125f1e840c139362bef0854ae6_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/404/"
+    },
+    "PokeLid/408.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/b8558e0a74714d9f0519a90cbffb2bd8_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/408/"
+    },
+    "PokeLid/405.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/f11b36b1639166804131d9e464fac8d9_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/405/"
+    },
+    "PokeLid/406.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/9e73d3dac08706213606acfa5508d3f2_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/406/"
+    },
+    "PokeLid/274.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e42f805cec6afc6610bf3fb60fa1302e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/274/"
+    },
+    "PokeLid/272.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/149f024197e1e9af562412f1f861e87b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/272/"
+    },
+    "PokeLid/273.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/81a26e93499f4f7b7646f134dceaf98e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/273/"
+    },
+    "PokeLid/271.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/2b38fff3956d1bef47f96d05ce465f6f_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/271/"
+    },
+    "PokeLid/293.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/13bc40cf9c71d3585a1d7250ec072043_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/293/"
+    },
+    "PokeLid/246.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/871d23d6e3da74231cd6d0c402b2ec3e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/246/"
+    },
+    "PokeLid/385.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/17c4234b2ec1619a5801f73f87742e27_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/385/"
+    },
+    "PokeLid/242.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/a61f60d4ef8ae9a401cc322fe9953951_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/242/"
+    },
+    "PokeLid/292.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e576fe03cd6caedf734295b94e40b1d3_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/292/"
+    },
+    "PokeLid/331.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/54d0f6d4443b068cf2328ea975e6f54a_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/331/"
+    },
+    "PokeLid/297.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/11b856a2714d8732b97c4de3a3eb54b3_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/297/"
+    },
+    "PokeLid/388.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/de7b40100ef8846319095eeda71c4089_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/388/"
+    },
+    "PokeLid/309.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/063983c387a9eb6bb1ca4748018fb7df_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/309/"
+    },
+    "PokeLid/386.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/db40a95379113f5cdffb84dc02a956e7_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/386/"
+    },
+    "PokeLid/244.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/642d73fc0560c98d9bb2123d61fe178a_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/244/"
+    },
+    "PokeLid/383.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/34f38b612591f542f7cde91c92431fe1_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/383/"
+    },
+    "PokeLid/333.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5fd9256575a991a946731d58af9d9177_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/333/"
+    },
+    "PokeLid/294.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5d34514d91c421e7eb38d33dd3aa4d5e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/294/"
+    },
+    "PokeLid/389.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/598c154d6772e0df2a69b8aa78f442ef_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/389/"
+    },
+    "PokeLid/335.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/43f237d285100171554ac6f1a0b3d5ae_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/335/"
+    },
+    "PokeLid/308.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/be9daa94605e7406128c8aef5c159b77_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/308/"
+    },
+    "PokeLid/295.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/3d94649159a7193785e0d718e9419ae4_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/295/"
+    },
+    "PokeLid/384.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/a9212a2a3b6d5b9347985b9ccd1beb0e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/384/"
+    },
+    "PokeLid/245.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/2ff24b4155bf1e32a81d809c7e8fa0c4_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/245/"
+    },
+    "PokeLid/330.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5e7b0f7a590d610047c48864ebaa692f_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/330/"
+    },
+    "PokeLid/415.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/7f1168d3590ddc36c4964cd276776c02_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/415/"
+    },
+    "PokeLid/387.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/f435d5251cfe91fa5532d1ab26ca47e4_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/387/"
+    },
+    "PokeLid/332.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/3079076ac9d1bd591d3d9fed6d5490bf_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/332/"
+    },
+    "PokeLid/334.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/44742a17501610a31bcbed2c84e725ff_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/334/"
+    },
+    "PokeLid/243.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c59edcc8c3f844e2d4b2d50b5b63f70e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/243/"
+    },
+    "PokeLid/414.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/a89748231037b875f1fa7ac013603073_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/414/"
+    },
+    "PokeLid/310.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/73080cfd2979568b56409864ffb75c41_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/310/"
+    },
+    "PokeLid/240.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ff1d441d552b5c89cd7254c986834349_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/240/"
+    },
+    "PokeLid/296.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/08fd5108b2fa7f649a3b4288b51dbb81_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/296/"
+    },
+    "PokeLid/241.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/38c81224354dc5eded2c52057638d817_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/241/"
+    },
+    "PokeLid/237.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/675edfc1e37d6a294429a9e35ed48504_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/237/"
+    },
+    "PokeLid/238.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/696baacc3630dbd8654850d1fb764e25_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/238/"
+    },
+    "PokeLid/239.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/723d14bb4afb1187b258976aa5094e0a_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/239/"
+    },
+    "PokeLid/104.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/984ab29a7f1a717d60d8faf6ab4ba956_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/104/"
+    },
+    "PokeLid/105.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d457b0b0d22eb88c9ef87d755c435ee0_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/105/"
+    },
+    "PokeLid/159.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/dadd75c86a5e66bf5392ba13716c2dfe_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/159/"
+    },
+    "PokeLid/160.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/61ed5a9f280a92b6a49269897c80870c_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/160/"
+    },
+    "PokeLid/161.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/cec84609550ebe0986175832b49f3666_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/161/"
+    },
+    "PokeLid/162.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/6e0c231cc1175791b00694844dc42904_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/162/"
+    },
+    "PokeLid/163.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e923d93de75da9471bc1eb6b2504b721_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/163/"
+    },
+    "PokeLid/352.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ba4d976110fe6bb12c1e0b7c0a312f7b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/352/"
+    },
+    "PokeLid/353.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/11fd9be6e92dc0be962656f7c238bef0_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/353/"
+    },
+    "PokeLid/382.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/47baa8ef80858e014f938cb01f16ab7b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/382/"
+    },
+    "PokeLid/206.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/8b79e350ab1d04a38f8dffc6baed16e5_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/206/"
+    },
+    "PokeLid/207.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/cd700d469950e929688fda7b763b46b9_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/207/"
+    },
+    "PokeLid/208.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/82bcc43d44a0c0ce158820a770ea8abb_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/208/"
+    },
+    "PokeLid/209.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d39830afa4791086bcb803f16950c7a2_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/209/"
+    },
+    "PokeLid/210.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c5b049a0ebabbe4653c901d1d7d285a5_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/210/"
+    },
+    "PokeLid/203.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/3b9a7a603fe46a8c9ca44daa6d465c4e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/203/"
+    },
+    "PokeLid/204.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/521884db6e67a711689a534f225e5555_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/204/"
+    },
+    "PokeLid/205.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/8e5813792f66a65c189ff519bafd76e8_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/205/"
+    },
+    "PokeLid/148.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/8c606a972fea1746e45dea9cf3f87c9e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/148/"
+    },
+    "PokeLid/149.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d3e08e12b17d3ff3befcd5225d3af30d_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/149/"
+    },
+    "PokeLid/150.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/138c801dc7696711d46521e013d6d7c3_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/150/"
+    },
+    "PokeLid/151.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d0bfb7bbc2a06d730b47b017a3e77cf7_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/151/"
+    },
+    "PokeLid/152.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/cf516896b4b7eb0cad8e8e3eeebbc99f_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/152/"
+    },
+    "PokeLid/343.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/1361a905da2d83b5309cd04822de4f32_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/343/"
+    },
+    "PokeLid/345.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5f390e91fa19495f13ca11ded3be39a0_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/345/"
+    },
+    "PokeLid/346.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/0647823671ac088cf1c2812389b1b5c9_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/346/"
+    },
+    "PokeLid/344.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/03e9a0983c54cc918c63b4db3a0fcc5e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/344/"
+    },
+    "PokeLid/342.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e5ee70fdd320e4d6792e7ee9890b2ace_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/342/"
+    },
+    "PokeLid/106.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/9124edb433debfc805f8e3dcf81142ef_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/106/"
+    },
+    "PokeLid/83.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/9dbcf5bd5c6c3fe0923fbe26eb38b5fd_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/83/"
+    },
+    "PokeLid/109.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/3af8acc5e98898f553ef0a9d3472dd75_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/109/"
+    },
+    "PokeLid/87.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/699a59ecb60c1f784eb89c546316a66c_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/87/"
+    },
+    "PokeLid/85.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c2c30a5636c8110a39aa6c37a46833a9_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/85/"
+    },
+    "PokeLid/108.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d63d0cd135a8ea0fdffba8c4c1a91044_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/108/"
+    },
+    "PokeLid/78.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/abf9db7af4414278a820045649dd91b9_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/78/"
+    },
+    "PokeLid/110.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/14cce541fd36605c5e7663e88d87aaa7_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/110/"
+    },
+    "PokeLid/82.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/b895c47d2aa420b0ee4f6de752d0b52b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/82/"
+    },
+    "PokeLid/76.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5eab25e1ec94bbda4e016964c1e4c0c2_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/76/"
+    },
+    "PokeLid/80.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/fa7745d9d2cf27532ece0df7ae94cdef_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/80/"
+    },
+    "PokeLid/84.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d3e1aa315a234beed33b5fdf0e57273f_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/84/"
+    },
+    "PokeLid/86.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/93d997a517ea711ef84cf02652df9b5d_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/86/"
+    },
+    "PokeLid/77.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/f6da3dcbdb1a5e3805efeae1aed62a31_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/77/"
+    },
+    "PokeLid/74.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ff3da633c56590b1692d2cc729807dd8_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/74/"
+    },
+    "PokeLid/300.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/4ed2700dca6b81175e2041b6015883ad_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/300/"
+    },
+    "PokeLid/79.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/89266fc70148e3988d2505b8bebec5e7_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/79/"
+    },
+    "PokeLid/107.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e4cc762f5c45d2e3b1c89fe016cad306_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/107/"
+    },
+    "PokeLid/75.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d41137bea205741d5a7f4cb7e5646494_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/75/"
+    },
+    "PokeLid/81.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/97b31d2afb1854865151081ffff89c13_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/81/"
+    },
+    "PokeLid/377.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/b394f41c1a92270caadde96879540675_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/377/"
+    },
+    "PokeLid/378.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/3c9c0b472e5a716415b65f5fd222035c_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/378/"
+    },
+    "PokeLid/379.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/24ee50a876d722099a40bd736aa424d0_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/379/"
+    },
+    "PokeLid/381.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/b9231fe3c20c2f21aa3b59fa2e15d2c9_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/381/"
+    },
+    "PokeLid/380.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/626d7178748566491c9757ab1611d4b6_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/380/"
+    },
+    "PokeLid/194.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/12a7f3eb91387a2de15ce4a4d07b76d9_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/194/"
+    },
+    "PokeLid/195.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/0fece4439cad84d032b8b5b1abe4bfbe_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/195/"
+    },
+    "PokeLid/196.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/bc3943f41c55662b08fff143d35e6001_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/196/"
+    },
+    "PokeLid/197.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/57b32929e283717a3c17bf5694ee5331_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/197/"
+    },
+    "PokeLid/288.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/45b93f3bf2e0617781b54d098c85e938_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/288/"
+    },
+    "PokeLid/289.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/639984e012e0fb49cb6697784322f5a6_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/289/"
+    },
+    "PokeLid/290.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/19e9d673ad1d496efdf895ddf8b2dd9e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/290/"
+    },
+    "PokeLid/291.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/1bf730cea4b0376a673d2aedefc19ce6_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/291/"
+    },
+    "PokeLid/327.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/db86984d919f6b77c13d3595895d4033_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/327/"
+    },
+    "PokeLid/328.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ec4704ac964ad623fcdc8e707c4cab98_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/328/"
+    },
+    "PokeLid/329.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/b7feef9605334785b629220d93968bd0_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/329/"
+    },
+    "PokeLid/40.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/97364ac57cfec00bae3532e5b86993e1_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/40/"
+    },
+    "PokeLid/298.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/1ec34abda217efe011cff081f744466e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/298/"
+    },
+    "PokeLid/34.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/55cd911fc9c25e0e8012891daa24946c_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/34/"
+    },
+    "PokeLid/32.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/30dbde7fe8d7f8d0cae358eecebfe44b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/32/"
+    },
+    "PokeLid/41.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/a657921a86223c0d151c52658fad232b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/41/"
+    },
+    "PokeLid/43.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/f7183a39726aa627e14ad95fbeaf881f_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/43/"
+    },
+    "PokeLid/29.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/80456987ca2775b7af3dffce1efbf964_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/29/"
+    },
+    "PokeLid/38.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5b76f33d2939d085b7b8877e4843b710_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/38/"
+    },
+    "PokeLid/35.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/b28655a215e13414ed57362a65800eef_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/35/"
+    },
+    "PokeLid/39.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/a110919f47d4cf2b904ebc498d449df2_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/39/"
+    },
+    "PokeLid/30.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c76924a522f5f4c6be3f7495f67175a3_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/30/"
+    },
+    "PokeLid/33.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/2f6edaf36ce1857f7f8942cf0bac2b2c_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/33/"
+    },
+    "PokeLid/37.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e898687780632f41f88293185dc187f9_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/37/"
+    },
+    "PokeLid/42.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/2eeafabec505047777390acd55805848_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/42/"
+    },
+    "PokeLid/28.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/3f8606c250a83239f508571b1484d584_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/28/"
+    },
+    "PokeLid/36.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/4ce0a7a8695de3b57c977499c004ae68_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/36/"
+    },
+    "PokeLid/97.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/46149907aafef8ebbb532d3adedfc0a6_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/97/"
+    },
+    "PokeLid/31.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c119928b9d5eaad8001359861af7ccad_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/31/"
+    },
+    "PokeLid/325.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/2c463a2dd4f605a830d338c012f560f1_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/325/"
+    },
+    "PokeLid/326.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5cfd8d62b32230e7062a428e6a8d5314_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/326/"
+    },
+    "PokeLid/433.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/551bad185b3f9a9d17c5f6f40d7febfc_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/433/"
+    },
+    "PokeLid/393.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/4ac408636042cae5deaff75207b9bf30_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/393/"
+    },
+    "PokeLid/390.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/9b80e14141a8c41fc519beaa1bde69f8_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/390/"
+    },
+    "PokeLid/449.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c788095c5594cd56004ce5193f87f011_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/449/"
+    },
+    "PokeLid/436.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c1359eed647d0b370136b487d0854b70_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/436/"
+    },
+    "PokeLid/396.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/207a12127b5a99f94f0fa04d69543a4a_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/396/"
+    },
+    "PokeLid/452.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/9c0a595989dd526afbd07bf111d7a2d3_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/452/"
+    },
+    "PokeLid/432.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d9bd03a57b3501b93226b157abadbb2d_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/432/"
+    },
+    "PokeLid/391.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/9326f1ab7b66840ba918c10e7c8478b2_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/391/"
+    },
+    "PokeLid/453.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/b616658313fb3050e2608e53805bbe69_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/453/"
+    },
+    "PokeLid/392.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/05938aa1104a2226b71dbc2b1e6de194_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/392/"
+    },
+    "PokeLid/395.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/31ea84ec8f10061d987ef8d7fc15c1da_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/395/"
+    },
+    "PokeLid/435.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d0827223105f6648da72d7595907c786_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/435/"
+    },
+    "PokeLid/434.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c4bd71337c16e241b3b9203a89f970e8_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/434/"
+    },
+    "PokeLid/450.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/3ab25d9876c61cc403ff6fd8bb3987c8_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/450/"
+    },
+    "PokeLid/437.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/299ea9629aaed7f41bf1554d2a09b05a_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/437/"
+    },
+    "PokeLid/394.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/7fc86d8a52fce05b93042fe1a127342a_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/394/"
+    },
+    "PokeLid/451.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/902cc23866cd95b207c0938bbefff0dd_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/451/"
+    },
+    "PokeLid/317.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/9f18ef1fb249c26b80202eabfd32d469_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/317/"
+    },
+    "PokeLid/315.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/82a8e4547e0d8ae6938fc9ca802c90e0_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/315/"
+    },
+    "PokeLid/316.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5cd7a8385c92d8774ca9fcf6577d93eb_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/316/"
+    },
+    "PokeLid/198.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/b13f6216991b853d40f37921b7b1a75c_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/198/"
+    },
+    "PokeLid/199.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/19ddba7b284e5f5bc16a8ac6b62776d1_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/199/"
+    },
+    "PokeLid/200.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ffa7e3a05b778ee19eb7e1c648fab1d3_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/200/"
+    },
+    "PokeLid/201.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c61b90c00e7cc84c950a7c030240fc4f_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/201/"
+    },
+    "PokeLid/202.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/8bc29983cee8593f888c394b13b50b06_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/202/"
+    },
+    "PokeLid/257.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/64eddebc32fe29d163ab826aea4181c1_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/257/"
+    },
+    "PokeLid/255.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/f7760dab549440c477f8b489e1add1ed_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/255/"
+    },
+    "PokeLid/256.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/aa70252404971db18df4f2bc527a951c_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/256/"
+    },
+    "PokeLid/478.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/1fd094dccc46d6d5a016ab6fc88a5ebf_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/478/"
+    },
+    "PokeLid/480.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/273a40e9db77b08bc4a8aadd8d8f5d6d_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/480/"
+    },
+    "PokeLid/430.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/7e0358daa2f0bd5c89903de1a57cecf8_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/430/"
+    },
+    "PokeLid/428.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e126c5112eda03d677eff9b92cab10cc_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/428/"
+    },
+    "PokeLid/476.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/9ad3148fd75c57b00c5e66503d73af38_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/476/"
+    },
+    "PokeLid/354.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/8a66b9b0f3d34972338794fc1b07dacd_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/354/"
+    },
+    "PokeLid/356.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/fd830fce9e6898daa219f632addce1a8_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/356/"
+    },
+    "PokeLid/479.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/4543d040f87f6f6edbc37f69e73abde7_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/479/"
+    },
+    "PokeLid/355.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/6440346e37eff89ad1803987d49c5289_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/355/"
+    },
+    "PokeLid/431.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/41ee5c22850c88cabf369c70302bd777_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/431/"
+    },
+    "PokeLid/427.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/9bc84a22210b01d1330da1a3d459e5d8_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/427/"
+    },
+    "PokeLid/358.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/2f09d6ddf8f545c9a622b7365735839f_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/358/"
+    },
+    "PokeLid/429.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/fcac6f042fa67019abd2dca48d815440_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/429/"
+    },
+    "PokeLid/477.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/7cab4fbef67520a2aa892e78044ba411_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/477/"
+    },
+    "PokeLid/357.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5b656d359478392214ecfa0fdfbd1cb6_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/357/"
+    },
+    "PokeLid/180.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ec206a3b8bd4d61296485b207d204370_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/180/"
+    },
+    "PokeLid/119.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/c66068946bb57f85df1cc9221816f761_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/119/"
+    },
+    "PokeLid/186.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/aa92f7d136b868b5252b1fc6994ce947_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/186/"
+    },
+    "PokeLid/185.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/dbe8fa0ecdf59974cf1c01b55f7f089b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/185/"
+    },
+    "PokeLid/116.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/cce5f8178d3186bff628ad5efe8e9962_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/116/"
+    },
+    "PokeLid/170.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/1d1261134ec64c046aacae63dba74c6f_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/170/"
+    },
+    "PokeLid/168.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/3da8c4d33f82dbd65c7092f4080c88ab_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/168/"
+    },
+    "PokeLid/167.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/dd75e9254b02cf00906b22ece20ed6a2_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/167/"
+    },
+    "PokeLid/115.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/0dc396d7b4e206b302245cb286cb828c_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/115/"
+    },
+    "PokeLid/179.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/73fdb713c9cec2bed36f015248b51725_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/179/"
+    },
+    "PokeLid/117.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/eb72ab472d06b001ae7e522937fda3b7_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/117/"
+    },
+    "PokeLid/164.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/7e8cdc1e3864f6802fe5c7c531f68074_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/164/"
+    },
+    "PokeLid/171.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/338c34ed7b70c9a65755b2894a04ecc1_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/171/"
+    },
+    "PokeLid/112.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/669e4e9f0164e147c365f0fa159d5186_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/112/"
+    },
+    "PokeLid/111.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/4df805be8a64d2c988d992788be19a9b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/111/"
+    },
+    "PokeLid/182.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/4214e59f59260308035a93441400b6fa_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/182/"
+    },
+    "PokeLid/114.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/8ce155eced18eb9355d00e77741e924b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/114/"
+    },
+    "PokeLid/181.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d8eb6198c178641e316d0936fccd06e0_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/181/"
+    },
+    "PokeLid/113.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/3a5e9189da60b8c54d2ccdbd184dc9dd_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/113/"
+    },
+    "PokeLid/118.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/40deb7e698a707b7ae456f46634f6a14_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/118/"
+    },
+    "PokeLid/183.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/a612a2a3e3d6d9a6cb7641ce25cfcdb7_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/183/"
+    },
+    "PokeLid/184.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ba1ab8ae9af98b080f9ed1d867cb75c9_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/184/"
+    },
+    "PokeLid/178.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/916517348882e6d81c6fd8e163ac8352_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/178/"
+    },
+    "PokeLid/165.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/7020590767375a1d51a3bb6af9b37edf_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/165/"
+    },
+    "PokeLid/169.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/249dfc49428f58aff38f37c46131982e_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/169/"
+    },
+    "PokeLid/4.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/3b15f5b988170e1ac987781317e3e6c4_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/4/"
+    },
+    "PokeLid/9.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5953fdc915091e1bfb6a059b8de5a086_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/9/"
+    },
+    "PokeLid/8.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/580f382c51079d1d67edbb02d23462f4_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/8/"
+    },
+    "PokeLid/7.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/079877ac0df6af8da9edc55ca9a06ae8_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/7/"
+    },
+    "PokeLid/6.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/2662aede3a093feb445970ca2e077f85_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/6/"
+    },
+    "PokeLid/5.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/80a6b07026c38a97c89436f59e3c5cc2_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/5/"
+    },
+    "PokeLid/3.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5c4e9fb2f499dee2fd8206c9a0926294_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/3/"
+    },
+    "PokeLid/2.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/79b15b766a24880ed19bda2ec4863ab2_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/2/"
+    },
+    "PokeLid/1.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/1a0d76db2fb9b2cd5857ad3ee233e054_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/1/"
+    },
+    "PokeLid/422.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5607d35bb32e267fd37f06948e578902_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/422/"
+    },
+    "PokeLid/175.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/130f21e980593ce7e537a81a804a1bc3_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/175/"
+    },
+    "PokeLid/235.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/070b79a26c3156a55e5f6b29b4780493_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/235/"
+    },
+    "PokeLid/231.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/d921024635f0de3420c032f5a1afa708_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/231/"
+    },
+    "PokeLid/425.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e4ee32e72e4e30c41254652f0b1383bf_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/425/"
+    },
+    "PokeLid/236.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/088f26f6fd18af3f64cc8d3e05af29ba_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/236/"
+    },
+    "PokeLid/232.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ace6dd945ee55438d6cc274d7d64dce2_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/232/"
+    },
+    "PokeLid/230.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/2fe8dcc15673cdcdbe781d3893d552eb_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/230/"
+    },
+    "PokeLid/174.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/38ee8e633d933570a2506d1ceba9290b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/174/"
+    },
+    "PokeLid/446.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/6ea8d929a518be32eb78754371390526_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/446/"
+    },
+    "PokeLid/234.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/037ab104126f6843a4d1264f42926ab5_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/234/"
+    },
+    "PokeLid/176.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/b084912808574bde91de683704e1503d_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/176/"
+    },
+    "PokeLid/423.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/623f50d4f0f1212ad2d8e5bebf791b51_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/423/"
+    },
+    "PokeLid/233.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/07ed34f46b856337cea843d294287933_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/233/"
+    },
+    "PokeLid/229.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/e7c237860cafa6647a8a41ea77066f22_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/229/"
+    },
+    "PokeLid/177.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/1a8c0a85ed3586e6076dac22272185d7_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/177/"
+    },
+    "PokeLid/424.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ad1c1aa56457a1e78f7b08da82f89868_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/424/"
+    },
+    "PokeLid/500.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/5dbab683b67538f7d0478d89f4711ab5_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/500/"
+    },
+    "PokeLid/496.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/eabc71ac59552a17b9931a44866e6dcb_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/496/"
+    },
+    "PokeLid/498.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/865f19a7112a16fa3b88eda62b686e5f_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/498/"
+    },
+    "PokeLid/499.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/4881d33c7f04e11367f22e6b081c6e55_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/499/"
+    },
+    "PokeLid/497.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/ad43bc051cd5f1984730e863794e9cf9_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/497/"
+    },
+    "PokeLid/490.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/692b4dc5772e4a42da8117ac26f2fdda_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/490/"
+    },
+    "PokeLid/487.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/f79121a17f5f589b40e2feedb2848d3b_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/487/"
+    },
+    "PokeLid/488.png": {
+      "url": "https://local.pokemon.jp/img/p/manhole/f745f645cf152dfe2988aa4105859155_m.png",
+      "source": "https://local.pokemon.jp/en/manhole/desc/488/"
+    }
+  }
+}

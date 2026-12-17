@@ -49,6 +49,15 @@ def create_app(cfg: config.Config | None = None) -> FastAPI:
     rallies = Rallies(cfg.rallies_path)
     auth = Auth(cfg)
     index_html = (STATIC / "index.html").read_text(encoding="utf-8")
+    # The GO stamper artwork is not in Git; without it the header falls back to a drawn stamp.
+    if (STATIC / "img" / "stamper.png").is_file():
+        stamp_symbol = ('<symbol id="i-stamp" viewBox="0 0 64 64">'
+                        '<image href="{{BASE}}/static/v/{{V}}/img/stamper.png" width="64" height="64"/></symbol>')
+    else:
+        stamp_symbol = ('<symbol id="i-stamp" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" '
+                        'stroke-linejoin="round"><path d="M9.5 3.5h5l-.8 6.5h3.8a2 2 0 0 1 2 2v2.5h-15V12a2 2 0 0 1 2-2h3.8Z"/>'
+                        '<path d="M6 18h12M7.5 21h9"/></g></symbol>')
+    index_html = index_html.replace("{{STAMP_SYMBOL}}", stamp_symbol)
     static_version = _static_version()
 
     app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
@@ -181,7 +190,8 @@ def create_app(cfg: config.Config | None = None) -> FastAPI:
             total = q("SELECT count(*) FROM backgrounds")
             title, desc = f"{whose}Backgrounds", f"{have} of {total} location and special backgrounds."
         elif rest == "scrapbook":
-            got = q("SELECT count(*) FROM rally_stamps")
+            got = sum(rallies.stamp_group(row["rally_id"], row["stamp_id"]) is not None
+                      for row in conn.execute("SELECT rally_id, stamp_id FROM rally_stamps"))
             title, desc = f"{whose}Scrapbook", f"GO Stamp Rallies: {got} stamp{'s' if got != 1 else ''} collected, with every stamp's coordinates."
         elif rest == "stats":
             title, desc = f"{whose}Pokédex stats", "Collection progress: Pokédex, shiny, Shadow, lucky, XXL, costumes and more."
@@ -284,7 +294,7 @@ def create_app(cfg: config.Config | None = None) -> FastAPI:
 
     def scrapbook_response(private: bool):
         with db.read() as conn:
-            mine = services.scrapbook(conn, private)
+            mine = services.scrapbook(conn, private, rallies)
         return JSONResponse({"rallies": rallies.doc().get("rallies", []), "updated": rallies.doc().get("updated"), **mine},
                             headers={"Cache-Control": "private, no-store" if private else "no-cache"})
 
@@ -385,6 +395,12 @@ def create_app(cfg: config.Config | None = None) -> FastAPI:
         return await write(lambda conn, batch: {"changed": services.set_stamps(
             conn, batch, rallies, data.get("rally_id"), data.get("stamp_ids"), data.get("how"),
             data.get("friend", ""), data.get("got_on"))})
+
+    @app.post(BASE + "/api/admin/resolve-stamp")
+    async def stamp_resolve(request: Request):
+        data = await body(request)
+        return await write(lambda conn, batch: {"changed": services.resolve_stamp(
+            conn, batch, rallies, data.get("rally_id"), data.get("stamp_id"), data.get("stamp_ids"))})
 
     @app.post(BASE + "/api/admin/rally-reward")
     async def rally_reward(request: Request):

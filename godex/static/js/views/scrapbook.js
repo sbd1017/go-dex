@@ -40,6 +40,7 @@ function tally(d, rally, groups = rally.groups) {
 }
 
 function when(r) {
+  if (r.schedule_unknown) return { text: r.archived ? 'Ended · date unverified' : 'Dates not verified', cls: r.archived ? 'ended' : 'soon' };
   const t = today();
   if (r.ends && r.ends < t) return { text: `Ended ${day(r.ends)}`, cls: 'ended' };
   if (r.starts && r.starts > t) return { text: `Starts ${day(r.starts)}`, cls: 'soon' };
@@ -79,7 +80,7 @@ function paint(main, app) {
     const text = norm(st.text);
     const shown = all.filter(r => {
       const x = tally(d, r);
-      const state = x.have === 0 ? 'none' : x.have === x.n ? 'done' : 'going';
+      const state = x.have === 0 ? 'none' : x.have === x.n && !r.catalogue_incomplete ? 'done' : 'going';
       return (st.show === 'all' || st.show === state)
         && (!text || norm(`${r.name} ${r.place} ${r.groups.map(g => g.name).join(' ')}`).includes(text));
     });
@@ -102,6 +103,9 @@ function paint(main, app) {
         h('input', { type: 'search', placeholder: 'Find: tokyo, poké lid, hokkaido ...', value: st.text, autocomplete: 'off',
           oninput: e => { st.text = e.target.value; list(); } })),
       seg),
+    app.admin && d.unresolved_stamps?.length ? h('p', { class: 'stamp-conflict small' },
+      `${d.unresolved_stamps.length} older stamp record(s) need a location. They are preserved and excluded from totals.`,
+      h('button', { class: 'btn sm', type: 'button', onclick: () => openRally(app, all.find(r => r.id === d.unresolved_stamps[0].rally_id)) }, 'Review stamp locations')) : null,
     count, grid,
     h('p', { class: 'muted small' }, 'Stamps you collected yourself count towards rewards; gifted ones fill the page but not the reward track. ',
       `Rally list updated ${d.updated ? day(d.updated) : ''}.`)));
@@ -112,16 +116,16 @@ function card(app, r) {
   const x = tally(st.data, r);
   const w = when(r);
   const bg = art(app, r);
-  const url = bgUrl(app, bg);
-  return h('button', { type: 'button', class: ['rallycard', x.have === x.n && 'done', w.cls], role: 'listitem', onclick: () => openRally(app, r),
+  const url = stampImage(app, r.image) || bgUrl(app, bg);
+  return h('button', { type: 'button', class: ['rallycard', x.have === x.n && !r.catalogue_incomplete && 'done', w.cls], role: 'listitem', onclick: () => openRally(app, r),
     'aria-label': `${r.name}: ${x.have} of ${x.n} stamps` },
-  h('span', { class: ['rally-art', !url && 'noart'] }, url ? h('img', { src: url, alt: '', loading: 'lazy', decoding: 'async', draggable: 'false' }) : icon('stamp'),
+  h('span', { class: ['rally-art', r.image && 'stamp-cover', !url && 'noart'] }, graphic(url),
     h('span', { class: ['rally-when', w.cls], text: w.text })),
   h('span', { class: 'rally-nm', text: r.name }),
   h('span', { class: 'rally-place', text: r.place }),
   bar(x),
   h('span', { class: 'rally-meta' }, h('b', { text: `${fmt(x.have)}/${fmt(x.n)}` }), ' stamps',
-    x.rewards > 1 || r.rule !== 'all' ? ` · ${fmt(x.ready)}/${fmt(x.rewards)} rewards` : x.ready ? ' · reward ready' : ''));
+    r.rule === 'unknown' ? '' : x.rewards > 1 || r.rule !== 'all' ? ` · ${fmt(x.ready)}/${fmt(x.rewards)} rewards` : x.ready ? ' · reward ready' : ''));
 }
 
 function bar(x) {
@@ -139,6 +143,19 @@ function openRally(app, r) {
   st.open = { repaint: () => paintRally(app, r, body, open) };
   paintRally(app, r, body, open);
   return dlg;
+}
+
+/** Local artwork only: keep the site's CSP and offline deployment behavior. */
+function stampImage(app, file) {
+  if (!file || !/^[A-Za-z0-9_./ ()-]+\.(png|webp)$/.test(file) || file.split('/').some(p => p === '..' || !p)) return null;
+  return `${app.cfg.base}/media/sprites/stamps/${file.split('/').map(encodeURIComponent).join('/')}`;
+}
+
+function graphic(url, cls = '', title = '') {
+  return h('span', { class: ['stamp-graphic', cls], title },
+    icon('stamp'),
+    url ? h('img', { src: url, alt: '', loading: 'lazy', decoding: 'async', draggable: 'false',
+      onerror: e => { e.currentTarget.remove(); } }) : null);
 }
 
 const coord = s => `${s.lat},${s.lng}`;
@@ -160,18 +177,20 @@ function paintRally(app, r, body, open) {
   const missing = stamps.filter(s => d.mine.get(`${r.id}|${s.id}`)?.how !== 'self');
   const head = h('div', { class: 'rally-head' },
     h('p', { class: 'rally-reward', text: r.reward }),
+    r.catalogue_incomplete ? h('p', { class: 'muted small', text: 'This rally lists the stamps identified so far. More locations may be missing.' }) : null,
+    r.source_note ? h('p', { class: 'muted small', text: r.source_note }) : null,
     h('p', { class: 'muted small' }, `${r.place} · ${w.text}`,
       r.source ? [' · ', h('a', { href: r.source, target: '_blank', rel: 'noopener noreferrer', text: 'Source' })] : null),
     bar(x),
     h('p', { class: 'rally-meta' }, h('b', { text: `${fmt(x.have)} of ${fmt(x.n)}` }), ' stamps',
-      x.gift ? ` (${fmt(x.gift)} gifted)` : '', ` · rewards ${fmt(x.ready)} of ${fmt(x.rewards)} ready, ${fmt(x.claimed)} claimed`),
+      x.gift ? ` (${fmt(x.gift)} gifted)` : '', r.rule === 'unknown' ? '' : ` · rewards ${fmt(x.ready)} of ${fmt(x.rewards)} ready, ${fmt(x.claimed)} claimed`),
     h('div', { class: 'dlg-actions start' },
       h('button', { class: 'btn sm', type: 'button', onclick: () => copyCoords(missing, 'Coordinates of the stamps still to collect') },
         icon('copy'), `Copy route (${fmt(missing.filter(s => s.lat != null).length)})`),
       h('button', { class: 'btn sm', type: 'button', onclick: () => copyCoords(stamps, 'All coordinates') }, icon('copy'), 'Copy all'),
       r.rule === 'all' ? rewardToggle(app, r, '', x.ready > 0) : null));
   const groups = r.groups.map(g => group(app, r, g, open));
-  body.replaceChildren(head, ...groups);
+  body.replaceChildren(head, ...unresolved(app, r), ...groups);
   const scroller = body.closest('.dlg-in');
   if (scroller) scroller.scrollTop = scroll;
 }
@@ -215,6 +234,7 @@ function stampRow(app, r, s) {
   const bg = s.background ? app.model.backgrounds.get(s.background) : null;
   return h('li', { class: ['stamp', how || 'none'] },
     state,
+    graphic(stampImage(app, s.image || r.image), 'stamp-thumb', s.image ? (s.image_note || 'Stamp artwork') : 'Rally illustration; exact stamp artwork not yet mapped'),
     h('div', { class: 'stamp-b' },
       h('b', { text: s.name }),
       h('span', { class: 'muted small' }, [s.place, s.note, m?.got_on && `${how === 'gift' ? 'gift' : 'got'} ${day(m.got_on)}`,
@@ -250,6 +270,29 @@ function pairClaims(app, r, g, gx) {
     h('span', { class: 'small', text }),
     h('button', { class: 'iconbtn sm', type: 'button', 'aria-label': 'One more claimed', disabled: claimed >= gx.ready,
       onclick: () => saveReward(app, r, ids[claimed], true) }, icon('plus')));
+}
+
+/** Old town-only IDs could mean more than one prefecture. Never guess their owner. */
+function unresolved(app, r) {
+  if (!app.admin) return [];
+  return (st.data.unresolved_stamps || []).filter(s => s.rally_id === r.id).map(s => {
+    const selected = new Set();
+    const action = h('button', { class: 'btn sm', type: 'button', disabled: true }, 'Assign selected locations');
+    action.addEventListener('click', async () => {
+      action.disabled = true;
+      try {
+        const result = await app.post('resolve-stamp', { rally_id: r.id, stamp_id: s.stamp_id, stamp_ids: [...selected] });
+        await after(app, result, 'Stamp location resolved');
+      } catch { action.disabled = selected.size === 0; }
+    });
+    return h('section', { class: 'stamp-conflict' },
+      h('h3', { text: `Choose the location for ${s.candidates[0]?.name || s.stamp_id}` }),
+      h('p', { class: 'small muted', text: 'An older record used the same name for different places. Your record is preserved, but does not count until you choose its location.' }),
+      h('p', { class: 'small', text: [s.how === 'gift' ? 'Gift' : 'Collected', s.got_on && day(s.got_on), s.friend && `from ${s.friend}`].filter(Boolean).join(' · ') }),
+      ...s.candidates.map(c => h('label', { class: 'rewardtoggle' },
+        h('input', { type: 'checkbox', onchange: e => { if (e.target.checked) selected.add(c.id); else selected.delete(c.id); action.disabled = selected.size === 0; } }),
+        `${c.name} — ${c.group}`)), action);
+  });
 }
 
 // ------------------------------------------------------------------ saving

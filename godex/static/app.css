@@ -614,3 +614,22 @@ button.stampstate:hover { border-color: var(--accent); }
   .stamp-b { flex-basis: calc(100% - 44px); }
   .coord { margin-left: 40px; }
 }
+
+/* Actual stamp art is separate from the collection toggle so its state stays clear. */
+.stamp-graphic { position: relative; display: grid; place-items: center; color: var(--text-3); }
+.stamp-graphic > .ic { width: 32px; height: 32px; }
+.stamp-graphic > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.stamp-thumb { flex: none; width: 64px; height: 64px; border-radius: 50%; overflow: hidden; background: var(--surface-2); }
+.stamp.none .stamp-thumb { opacity: .45; filter: grayscale(1); }
+.rally-art > .stamp-graphic { width: 100%; height: 100%; }
+.rally-art.stamp-cover img { padding: 16px; object-fit: contain; }
+.rallycard.ended .rally-art.stamp-cover img { filter: none; }
+.stamp-conflict { display: grid; gap: 10px; padding: 16px; border: 1px solid var(--line-2); border-radius: 12px; }
+.stamp-conflict .btn { justify-self: start; }
+@media (max-width: 560px) {
+  .stamp-b { flex-basis: calc(100% - 124px); }
+  .stamp .coord { margin-left: 114px; max-width: calc(100% - 154px); }
+}
+
+/* The original GO stamper needs enough room for its coloured silhouette. */
+.iconbtn .ic-stamp { width: 30px; height: 30px; }
