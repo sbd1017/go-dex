@@ -171,9 +171,11 @@ with db.write() as conn:
             ready = [""] if len(mine) == sum(len(g["stamps"]) for g in r["groups"]) else []
         elif r["rule"] == "each":
             ready = sorted(mine)
-        else:
+        elif r["rule"] == "pairs":
             ready = [f"{g['name']}#{i}" for g in r["groups"]
                      for i in range(1, len([x for x in g["stamps"] if x["id"] in mine]) // 2 + 1)]
+        else:                                        # rewards not verified yet: nothing to claim
+            ready = []
         for rid in ready:
             if srnd.random() < 0.8:
                 services.set_rally_reward(conn, batch, rallies, r["id"], rid, True, stamp_day(r))
