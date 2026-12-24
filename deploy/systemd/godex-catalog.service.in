@@ -1,4 +1,5 @@
-# Weekly Pokédex catalog update: downloads the public sources, rebuilds, checks and loads the catalog.
+# Daily Pokédex catalog update: downloads the public sources, rebuilds, checks and loads the catalog, then fetches
+# missing icons if ICON_SOURCE is set in deploy.env.
 # The only godex process with internet access; the web app itself has none.
 [Unit]
 Description=godex: update the Pokédex catalog (new Pokémon, forms, costumes, shinies, backgrounds)
@@ -14,6 +15,8 @@ Environment=PYTHONUNBUFFERED=1
 Environment=PYTHONDONTWRITEBYTECODE=1
 Environment=DEX_DATA_DIR=@APP_DIR@/var
 Environment=DEX_AUTH=@AUTH@
+Environment=DEX_SPRITES_DIR=@APP_DIR@/media/sprites
+Environment=DEX_ICON_SOURCE=@ICON_SOURCE@
 ExecStart=@APP_DIR@/.venv/bin/python -m godex.cli catalog-update
 Nice=10
 TimeoutStartSec=15min
@@ -23,7 +26,7 @@ PrivateTmp=true
 PrivateDevices=true
 ProtectSystem=strict
 ProtectHome=read-only
-ReadWritePaths=@APP_DIR@/var
+ReadWritePaths=@APP_DIR@/var -@APP_DIR@/media/sprites/auto
 ProtectKernelTunables=true
 ProtectKernelModules=true
 ProtectControlGroups=true

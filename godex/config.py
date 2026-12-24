@@ -19,6 +19,7 @@ class Config:
     secure_cookies: bool
     public_origins: tuple     # extra allowed Origin values for admin POSTs
     pokeapi_db: pathlib.Path | None  # optional PokeAPI SQLite file for species facts (see godex/pokedex_facts.py)
+    icon_source: str          # where catalog-update gets missing icons from, a URL ('' = off, see godex/icons.py)
     host: str
     port: int
 
@@ -53,6 +54,7 @@ def load() -> Config:
         secure_cookies=env("DEX_SECURE_COOKIES", "1") == "1",
         public_origins=tuple(o for o in env("DEX_PUBLIC_ORIGINS", "").split(",") if o),
         pokeapi_db=pathlib.Path(pokeapi) if (pokeapi := env("DEX_POKEAPI_DB", "/srv/pokeapi/pokeapi.sqlite")) else None,
+        icon_source=env("DEX_ICON_SOURCE", ""),
         host=env("DEX_HOST", "127.0.0.1"),
         port=int(env("DEX_PORT", "8782")),
     )

@@ -48,8 +48,8 @@ Serve it over HTTPS (cookies are `Secure` unless `DEX_SECURE_COOKIES=0`). Remove
 
 New Pokémon, forms, costumes, shinies and backgrounds reach the catalog in two ways:
 
-* **Automatically, every week** (with `--install`): `<service>-catalog.timer` runs `python -m godex.cli catalog-update`
-  on Monday mornings. It downloads the sources, rebuilds the catalog, and only if it passes the checks (no species
+* **Automatically, every day** (with `--install`): `<service>-catalog.timer` runs `python -m godex.cli catalog-update`
+  each morning. It downloads the sources, rebuilds the catalog, and only if it passes the checks (no species
   lost, no big drop in forms, shinies or backgrounds) saves it as `var/catalog.json` and loads it. If a source is
   down or changed shape, nothing changes and the run is marked failed (`journalctl -u <service>-catalog`). What an
   update added is listed on the admin Data page. This is the only godex process with internet access.
@@ -57,5 +57,7 @@ New Pokémon, forms, costumes, shinies and backgrounds reach the catalog in two 
   and shipped by a deploy. Whichever catalog was built most recently is the one used.
 
 Your collection is never touched by an update, and the "Counts" switch on any variant always beats the catalog.
-New costumes may need icons: `python tools/fetch_sprites.py` (only downloads what is missing), then deploy with
-`--sprites`.
+New costumes may need icons. Either run `python tools/fetch_sprites.py` (only downloads what is missing) and deploy with
+`--sprites`, or set `ICON_SOURCE` in `deploy.env` to the URL of a folder of GO icons: the daily update then fetches the
+icons of released forms that have none, into `media/sprites/auto/`. An icon the source does not have yet is asked for
+daily for two weeks, then weekly. Your own files always win, and `--sprites` leaves that folder alone.

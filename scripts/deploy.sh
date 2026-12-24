@@ -29,7 +29,7 @@ fi
 render() {  # template -> stdout
   sed -e "s|@APP_DIR@|$APP_DIR|g" -e "s|@APP_USER@|$APP_USER|g" -e "s|@PORT@|$PORT|g" -e "s|@BASE_PATH@|$BASE_PATH|g" \
       -e "s|@AUTH@|$AUTH|g" -e "s|@IDENTITY_INCLUDE@|$IDENTITY_INCLUDE|g" -e "s|@LOG_FORMAT@|$LOG_FORMAT|g" \
-      -e "s|@PROXY_CREDENTIAL@|$PROXY_CREDENTIAL|g" -e "$PROXY_KEY_SED" "$1"
+      -e "s|@ICON_SOURCE@|${ICON_SOURCE:-}|g" -e "s|@PROXY_CREDENTIAL@|$PROXY_CREDENTIAL|g" -e "$PROXY_KEY_SED" "$1"
 }
 STAGE="$(mktemp -d)"; trap 'rm -rf "$STAGE"' EXIT
 render deploy/systemd/godex.service.in > "$STAGE/$SERVICE.service"
@@ -49,7 +49,7 @@ rsync -rlt --delete --exclude '.git/' --exclude '.venv/' --exclude 'var/' --excl
 if [[ $SPRITES == 1 ]]; then
   echo "== sprites"
   ssh "$DEPLOY_HOST" "mkdir -p '$APP_DIR/media/sprites'"
-  rsync -rt --delete media/sprites/ "$DEPLOY_HOST:$APP_DIR/media/sprites/"
+  rsync -rt --delete --exclude '/auto/' media/sprites/ "$DEPLOY_HOST:$APP_DIR/media/sprites/"
 fi
 rsync -rt "$STAGE/" "$DEPLOY_HOST:/tmp/godex-deploy/"
 
@@ -95,6 +95,8 @@ for path in (key_path, snip_path):
     os.chmod(path, 0o600)
 PY
 fi
+# icons the catalog update fetches itself (ICON_SOURCE): the only sprites folder the service user may write to
+sudo -n install -d -m 0755 -o "$APP_USER" -g "$APP_USER" media/sprites/auto
 # systemd units: replace when changed (not only on --install), so unit changes reach existing servers
 units=0
 for u in "$SERVICE.service" "$SERVICE-backup.service" "$SERVICE-backup.timer" "$SERVICE-catalog.service" "$SERVICE-catalog.timer"; do

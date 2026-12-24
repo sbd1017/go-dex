@@ -32,7 +32,7 @@ SOURCES = {
     "leekduck_shiny.json": "https://leekduck.com/shiny/pms.json",
     "pvpoke.json": "https://raw.githubusercontent.com/pvpoke/pvpoke/master/src/data/gamemaster.min.json",
 }
-USER_AGENT = "godex-catalog-builder/1.0 (self-hosted Pokemon GO collection tracker; weekly)"   # ASCII only
+USER_AGENT = "godex-catalog-builder/1.0 (self-hosted Pokemon GO collection tracker; daily)"   # ASCII only
 MONTHS = {"JAN": "January", "FEB": "February", "MAR": "March", "APR": "April", "JUN": "June", "JUL": "July",
           "AUG": "August", "SEP": "September", "OCT": "October", "NOV": "November", "DEC": "December"}
 REGIONS = {1: "kanto", 2: "johto", 3: "hoenn", 4: "sinnoh", 5: "unova", 6: "kalos", 7: "alola", 8: "galar", 9: "paldea"}

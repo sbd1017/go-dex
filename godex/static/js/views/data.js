@@ -117,7 +117,7 @@ function catalogCard(m) {
     h('p', { class: 'muted small', text: items.slice(0, 40).join(', ') + (items.length > 40 ? ` and ${items.length - 40} more` : '') })) : null);
   return h('div', { class: 'card-form wide' }, h('h2', { text: 'Pokédex updates' }),
     h('p', { class: 'muted', text: 'New Pokémon, forms, costumes, shinies and backgrounds are picked up from the game data and ' +
-      `Leek Duck's shiny list (weekly, on the server). Your collection is never changed by an update, and your own "Counts" switches always win.` }),
+      `Leek Duck's shiny list (daily, on the server). Your collection is never changed by an update, and your own "Counts" switches always win.` }),
     h('p', { class: 'small' }, `Catalog built ${when(m.raw.catalog_built_at)} · loaded ${when(info.loaded_at)}`),
     ch ? h('div', { class: 'cat-changes' }, h('p', { class: 'small', text: `Last update with something new: ${when(ch.at)}` }),
       list('new Pokémon', ch.species), list('new forms and costumes', ch.forms), list('new shinies', ch.shinies),

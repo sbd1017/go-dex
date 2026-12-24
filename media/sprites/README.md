@@ -19,6 +19,11 @@ The PokeMiners `pogo_assets` repository ("Images/Pokemon - 256x256/Addressable A
 Or run `python tools/fetch_sprites.py` to download the icons the catalog names from a public mirror
 (about 2,900 files, 80 MB).
 
+## Fetched by the server
+
+`auto/` holds icons the daily catalog update fetched itself (off by default, see `ICON_SOURCE` in docs/DEPLOY.md).
+A file of the same name in this folder wins over it.
+
 ## Your own picture for one form
 
 Put it in `custom/`, named by the form id (shown in the admin page and in `data/catalog.json`):

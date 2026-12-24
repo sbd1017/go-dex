@@ -17,4 +17,4 @@ First release.
 * Link previews, Add to Home Screen, versioned static files.
 * Copy for Pokémon GO: any result as an in-game search string (Pokédex numbers plus GO words).
 * Catalog: shinies per form and costume from Leek Duck's shiny list; older costumes (stored as "costumes" rather
-  than forms in the game data) included; weekly checked updates on the server with a "what's new" list.
+  than forms in the game data) included; daily checked updates on the server with a "what's new" list.

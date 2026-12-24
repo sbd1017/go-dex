@@ -1,8 +1,8 @@
 [Unit]
-Description=godex: weekly Pokédex catalog update
+Description=godex: daily Pokédex catalog update
 
 [Timer]
-OnCalendar=Mon *-*-* 05:20
+OnCalendar=*-*-* 05:20
 RandomizedDelaySec=45min
 Persistent=true
 

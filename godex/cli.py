@@ -3,7 +3,8 @@
   init                      create the database and load data/catalog.json
   catalog-load [PATH]       (re)load the catalog (default: the newest one); your collection is never touched
   catalog-update            download the sources, rebuild the catalog, check it, save it in var/ and load it
-                            (needs internet; run weekly by the catalog timer, see docs/DEPLOY.md)
+                            (needs internet; run daily by the catalog timer, see docs/DEPLOY.md); then fetch
+                            missing icons if DEX_ICON_SOURCE is set
   set-password              set the admin password for DEX_AUTH=password (stored hashed in var/admin.json)
   hash-password             print a hash for DEX_ADMIN_PASSWORD_HASH instead
   backup [--keep N]         online backup into var/backups (integrity-checked), keep the newest N (default 30)
@@ -68,7 +69,10 @@ def main(argv=None):
         path = pathlib.Path(getattr(args, "path", None) or cfg.current_catalog())
         print(json.dumps(catalog.load(db, path)))
     elif args.cmd == "catalog-update":
-        sys.exit(catalog_update(cfg, db))
+        code = catalog_update(cfg, db)
+        if cfg.icon_source:
+            icons_update(cfg)
+        sys.exit(code)
     elif args.cmd == "backup":
         dest = cfg.data_dir / "backups" / f"dex-{dt.datetime.now().strftime('%Y%m%d-%H%M%S')}.sqlite3"
         db.backup(dest)
@@ -132,6 +136,17 @@ def catalog_update(cfg, db) -> int:
     result = catalog.load(db, cfg.auto_catalog_path)
     print(json.dumps({"built_at": new["built_at"], **result}))
     return 0
+
+
+def icons_update(cfg) -> None:
+    """Icons are a nicety: a problem here is reported but never fails the catalog update."""
+    from . import icons
+    try:
+        cat = json.loads(cfg.current_catalog().read_text(encoding="utf-8"))
+        result = icons.fetch_missing(cat, cfg.sprites_dir, cfg.icon_source, cfg.data_dir / "icons-tried.json")
+        print("icons: " + json.dumps(result))
+    except (OSError, ValueError) as exc:
+        print(f"icons: skipped, {type(exc).__name__}: {exc}", file=sys.stderr)
 
 
 def catalog_problems(current: dict, new: dict) -> list[str]:
