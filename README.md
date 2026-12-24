@@ -1,22 +1,23 @@
 # godex
 
-A searchable Pokémon GO collection Pokédex you can host yourself. It shows what is in your Pokédex, what you
-are missing, what you want and what you have for trade, down to the level of "shiny XXL Pikachu with the
-Madrid background".
+If you collect or trade in Pokémon GO, you get asked "do you have this shiny?" again and again, and every answer
+means digging through your storage. godex is a collection Pokédex you host yourself, so you can send a link instead.
 
-The public page is read only, so you can send people a link instead of answering "do you have this shiny?"
-for the hundredth time. Editing happens on a private admin page that works well on a phone, so you can
-update it while you play.
-
-Not affiliated with Niantic, Scopely, Nintendo, The Pokémon Company or GAME FREAK. No Pokémon images are
-included (see [Images](#images)).
+* **See what you have and what's missing**, down to the level of "shiny XXL Pikachu with the Madrid background".
+* **Search it like the game**: `shiny, missing` or `pikachu, costume`. Every search has its own link to share.
+* **Take a result back into Pokémon GO** as a search string to paste into your storage.
+* **Show your wishlist and what you have for trade.** Visitors can compare them with their own list.
+* **Update it from your phone while you play.** Visitors can only look; editing is on a private admin page.
 
 **Try it:** [mubar.uk/dex](https://mubar.uk/dex/) is a public demo with a made-up collection (a level 72
 trainer who plays most events). Anyone can edit it at `/dex/admin`, and it resets every night.
 
 ![The Pokédex grid](docs/screenshots/grid.webp)
 
-## What it does
+Not affiliated with Niantic, Scopely, Nintendo, The Pokémon Company or GAME FREAK. No Pokémon images are
+included (see [Images](#images)).
+
+## Features in detail
 
 * **Pokédex** grid that feels like the in-game one: silhouettes for what you don't have, type-tinted cards
   for what you do, small icons for shiny, shadow, lucky, XXL, backgrounds, costumes, wishlist and trade.
