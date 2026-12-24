@@ -15,7 +15,7 @@
     "PXP": "PXP",
     "BB": "BB"
   },
-  "_untargeted": "Forms that exist in the game data but cannot be caught or kept (battle-only or internal), or are not announced for GO (Silvally types other than Normal). They stay in the catalog but do not count towards completion.",
+  "_untargeted": "Forms that exist in the game data but cannot be caught or kept (battle-only or internal), or are not out in GO (Silvally types other than Normal; Spinda patterns 10-20, only the first nine were released). They stay in the catalog but do not count towards completion.",
   "untargeted_forms": [
     "WISHIWASHI_SCHOOL",
     "SILVALLY_FIGHTING",
@@ -45,7 +45,18 @@
     "EISCUE_NOICE",
     "MORPEKO_HANGRY",
     "CRAMORANT_GULPING",
-    "CRAMORANT_GORGING"
+    "CRAMORANT_GORGING",
+    "SPINDA_09",
+    "SPINDA_10",
+    "SPINDA_11",
+    "SPINDA_12",
+    "SPINDA_13",
+    "SPINDA_14",
+    "SPINDA_15",
+    "SPINDA_16",
+    "SPINDA_17",
+    "SPINDA_18",
+    "SPINDA_19"
   ],
   "untargeted_form_suffixes": [
     "_S"
@@ -60,7 +71,7 @@
     "772": {"released": true},
     "773": {"released": true}
   },
-  "_forms": "Per-form flag overrides keyed by form id: released, shiny, shadow, dynamax, name, kind. Dynamax: forms newer than the game master's Max Battle list.",
+  "_forms": "Per-form flag overrides keyed by form id: released, shiny, shadow, dynamax, name, kind, image (GO icon name). Dynamax: forms newer than the game master's Max Battle list.",
   "forms": {
     "DIALGA": {"dynamax": true},
     "PALKIA": {"dynamax": true},
@@ -70,8 +81,13 @@
     "MINIOR_GREEN": {"name": "Green Core"},
     "MINIOR_BLUE": {"name": "Blue Core"},
     "MINIOR_INDIGO": {"name": "Indigo Core"},
-    "MINIOR_VIOLET": {"name": "Violet Core"}
+    "MINIOR_VIOLET": {"name": "Violet Core"},
+    "KYUREM": {"image": "pm646.fNORMAL"},
+    "GENESECT": {"image": "pm649.fNORMAL"},
+    "EEVEE_MAY_2023": {"image": "pm133.cMAY_2023.g2"}
   },
+  "_one_icon_species": "Species whose forms all look the same and share the plain pm<dex> icon in the game: Scatterbug and Spewpa (only Vivillon shows its pattern).",
+  "one_icon_species": [664, 665],
   "background_tokens": {
     "GOFEST": "GO Fest",
     "GOTOUR": "GO Tour",

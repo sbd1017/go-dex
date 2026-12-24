@@ -309,6 +309,9 @@ def build(src: dict, ov: dict) -> dict:
             if f["name"] and f["name"] in seen_names:
                 f["name"] = f"{f['name']} ({titleize(f['code'], ov['form_name_tokens'])})"
             seen_names[f["name"]] = f
+        if dex in ov.get("one_icon_species", []):
+            for f in mine:
+                f["image"] = f"pm{dex}"
         if sp["gmax"]:
             # Gigantamax is recorded as a variant of the base form, with its own icon.
             first = mine[0]

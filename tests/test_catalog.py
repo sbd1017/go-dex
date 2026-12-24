@@ -104,3 +104,12 @@ def test_pvpoke_only_adds_released_species():
     src["released_pokemon.json"] = {"1": {"name": "Bulbasaur"}}
     src["pvpoke.json"] = {"pokemon": [{"dex": 1, "speciesId": "bulbasaur", "released": False}]}
     assert catalog_build.build(src, OV)["species"][0]["released"] is True     # never takes one away
+
+
+def test_icon_names_can_be_corrected():
+    forms = {f["id"]: f for f in catalog_build.build(sources(), OV | {"one_icon_species": [1]})["forms"]}
+    assert {f["image"] for f in forms.values()} == {"pm1"}
+    assert forms["BULBASAUR_JAN_2020"]["shiny"] is True              # decided by its own name, before
+    ov = OV | {"forms": OV["forms"] | {"BULBASAUR": {"image": "pm1.fNORMAL"}}}
+    forms = {f["id"]: f for f in catalog_build.build(sources(), ov)["forms"]}
+    assert forms["BULBASAUR"]["image"] == "pm1.fNORMAL" and forms["BULBASAUR"]["shiny"] is True
